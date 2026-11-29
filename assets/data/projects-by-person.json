@@ -1,0 +1,311 @@
+{
+ "generated_from": 26,
+ "people": {
+  "lauren-wewer": [
+   {
+    "title": "Enabling Technology and Grid-Tied Testbed for Efficient, Flexible Distribution Transformers",
+    "href": "research/projects/enabling-technology-and-grid-tied-testbed-for-efficient-flex.html",
+    "status": "Just starting",
+    "role": "PhD Student"
+   },
+   {
+    "title": "Advanced Co-Based Nanocrystalline Soft Magnetics for Extreme Temperature Inductor Applications",
+    "href": "research/projects/advanced-co-based-nanocrystalline-soft-magnetics-for-extreme.html",
+    "status": "Completed",
+    "role": "PhD student"
+   },
+   {
+    "title": "Metal Amorphous Nanocomposite (MANC) Alloys and In-Line Manufacturing",
+    "href": "research/projects/metal-amorphous-nanocomposite-manc-alloys-and-in-line-manufa.html",
+    "status": "Completed",
+    "role": "PhD Student"
+   },
+   {
+    "title": "Study on Annealing Effect of Ultrathin Electrical Steel with Control of Strip Tension",
+    "href": "research/projects/study-on-annealing-effect-of-ultrathin-electrical-steel-with.html",
+    "status": "Completed",
+    "role": "PhD Student"
+   }
+  ],
+  "yuankang-wang": [
+   {
+    "title": "Advanced Co-Based Nanocrystalline Soft Magnetics for Extreme Temperature Inductor Applications",
+    "href": "research/projects/advanced-co-based-nanocrystalline-soft-magnetics-for-extreme.html",
+    "status": "Completed",
+    "role": "PhD student"
+   }
+  ],
+  "tyler-paplham": [
+   {
+    "title": "Advanced Co-Based Nanocrystalline Soft Magnetics for Extreme Temperature Inductor Applications",
+    "href": "research/projects/advanced-co-based-nanocrystalline-soft-magnetics-for-extreme.html",
+    "status": "Completed",
+    "role": "PhD student"
+   }
+  ],
+  "khurram-naeem": [
+   {
+    "title": "Agentic AI for Distributed Acoustic Sensing Event Detection",
+    "href": "research/projects/agentic-ai-for-distributed-acoustic-sensing-event-detection.html",
+    "status": "Ongoing",
+    "role": "research faculty"
+   },
+   {
+    "title": "Deep Learning Surrogates for Guided Wave Simulation in Pipes",
+    "href": "research/projects/deep-learning-surrogates-for-guided-wave-simulation-in-pipes.html",
+    "status": "Ongoing",
+    "role": "research faculty"
+   },
+   {
+    "title": "Guided Wave Inspection and Imaging using Distributed Fiber-Optic Sensors",
+    "href": "research/projects/guided-wave-inspection-and-imaging-using-distributed-fiber-o.html",
+    "status": "Ongoing",
+    "role": "Co-PI, research faculty"
+   },
+   {
+    "title": "Urban Dark Fiber Sensing Across Pittsburgh",
+    "href": "research/projects/urban-dark-fiber-sensing-across-pittsburgh.html",
+    "status": "Ongoing",
+    "role": "research faculty"
+   },
+   {
+    "title": "AI-Enhanced Distributed Optical Fiber Sensing Technology for Real-Time Monitoring of Dry Cask Storage Systems",
+    "href": "research/projects/ai-enhanced-distributed-optical-fiber-sensing-technology-for.html",
+    "status": "",
+    "role": "Faculty / Research Participant"
+   },
+   {
+    "title": "Hybrid Distributed pH, CO2, Temperature, and Acoustic Sensing for Monitoring and Verification of Marine Carbon Dioxide Removal Applications",
+    "href": "research/projects/hybrid-distributed-ph-co2-temperature-and-acoustic-sensing-f.html",
+    "status": "",
+    "role": "Co-PI · Faculty / Research Participant — University of Pittsburgh"
+   },
+   {
+    "title": "Monitoring of Molten Salt and Other Nuclear Reactor Application Environments with Optical Fiber Sensors",
+    "href": "research/projects/monitoring-of-molten-salt-and-other-nuclear-reactor-applicat.html",
+    "status": "",
+    "role": "Faculty / Research Participant"
+   }
+  ],
+  "prince-panta": [
+   {
+    "title": "Agentic AI for Distributed Acoustic Sensing Event Detection",
+    "href": "research/projects/agentic-ai-for-distributed-acoustic-sensing-event-detection.html",
+    "status": "Ongoing",
+    "role": "PhD student"
+   },
+   {
+    "title": "Deep Learning Surrogates for Guided Wave Simulation in Pipes",
+    "href": "research/projects/deep-learning-surrogates-for-guided-wave-simulation-in-pipes.html",
+    "status": "Ongoing",
+    "role": "PhD student"
+   },
+   {
+    "title": "Guided Wave Inspection and Imaging using Distributed Fiber-Optic Sensors",
+    "href": "research/projects/guided-wave-inspection-and-imaging-using-distributed-fiber-o.html",
+    "status": "Ongoing",
+    "role": "PhD student"
+   },
+   {
+    "title": "Urban Dark Fiber Sensing Across Pittsburgh",
+    "href": "research/projects/urban-dark-fiber-sensing-across-pittsburgh.html",
+    "status": "Ongoing",
+    "role": "PhD student"
+   }
+  ],
+  "enrico-sarcinelli": [
+   {
+    "title": "Agentic AI for Distributed Acoustic Sensing Event Detection",
+    "href": "research/projects/agentic-ai-for-distributed-acoustic-sensing-event-detection.html",
+    "status": "Ongoing",
+    "role": "PhD student"
+   },
+   {
+    "title": "Deep Learning Surrogates for Guided Wave Simulation in Pipes",
+    "href": "research/projects/deep-learning-surrogates-for-guided-wave-simulation-in-pipes.html",
+    "status": "Ongoing",
+    "role": "PhD student"
+   },
+   {
+    "title": "Guided Wave Inspection and Imaging using Distributed Fiber-Optic Sensors",
+    "href": "research/projects/guided-wave-inspection-and-imaging-using-distributed-fiber-o.html",
+    "status": "Ongoing",
+    "role": "PhD student"
+   },
+   {
+    "title": "Urban Dark Fiber Sensing Across Pittsburgh",
+    "href": "research/projects/urban-dark-fiber-sensing-across-pittsburgh.html",
+    "status": "Ongoing",
+    "role": "PhD student"
+   },
+   {
+    "title": "AI-Enhanced Distributed Optical Fiber Sensing Technology for Real-Time Monitoring of Dry Cask Storage Systems",
+    "href": "research/projects/ai-enhanced-distributed-optical-fiber-sensing-technology-for.html",
+    "status": "",
+    "role": "Student Participant"
+   }
+  ],
+  "shovan-raj-shrestha": [
+   {
+    "title": "Agentic AI for Distributed Acoustic Sensing Event Detection",
+    "href": "research/projects/agentic-ai-for-distributed-acoustic-sensing-event-detection.html",
+    "status": "Ongoing",
+    "role": "PhD student, Electrical and Computer Engineering"
+   }
+  ],
+  "hauwa-adedo": [
+   {
+    "title": "Amorphous/Nanocrystalline Alloy Design",
+    "href": "research/projects/amorphous-nanocrystalline-alloy-design.html",
+    "status": "Ongoing",
+    "role": "Student"
+   }
+  ],
+  "todd-marzec": [
+   {
+    "title": "Electric Field and Voltage Stress Modeling for Medium-Voltage, Medium Frequency Transformers",
+    "href": "research/projects/electric-field-and-voltage-stress-modeling-for-medium-voltag.html",
+    "status": "Ongoing",
+    "role": "PhD Student"
+   },
+   {
+    "title": "Multi-Winding, Medium-Frequency Transformer Design and optimization for Multi-Port Solid-State Transformer",
+    "href": "research/projects/multi-winding-medium-frequency-transformer-design-and-optimi.html",
+    "status": "Ongoing",
+    "role": "PhD Student"
+   }
+  ],
+  "yang-duan-su": [
+   {
+    "title": "Embedded Fiber Optic Sensors for Real Time Monitoring of Battery Systems and Other Electrical Assets",
+    "href": "research/projects/embedded-fiber-optic-sensors-for-real-time-monitoring-of-bat.html",
+    "status": "",
+    "role": "Primary Researcher"
+   }
+  ],
+  "bishal-bhandari": [
+   {
+    "title": "Engineering Soft Magnetic Ferrites for Wide-Bandgap Power Electronics",
+    "href": "research/projects/engineering-soft-magnetic-ferrites-for-wide-bandgap-power-el.html",
+    "status": "Ongoing",
+    "role": "PhD candidate"
+   },
+   {
+    "title": "Innovative Magnetic Material Solutions For Navy High-frequency Power Systems",
+    "href": "research/projects/innovative-magnetic-material-solutions-for-navy-high-frequen.html",
+    "status": "Ongoing",
+    "role": "PhD student"
+   }
+  ],
+  "zisong-wang": [
+   {
+    "title": "Engineering Soft Magnetic Ferrites for Wide-Bandgap Power Electronics",
+    "href": "research/projects/engineering-soft-magnetic-ferrites-for-wide-bandgap-power-el.html",
+    "status": "Ongoing",
+    "role": "PhD student"
+   },
+   {
+    "title": "Innovative Magnetic Material Solutions For Navy High-frequency Power Systems",
+    "href": "research/projects/innovative-magnetic-material-solutions-for-navy-high-frequen.html",
+    "status": "Ongoing",
+    "role": "Ph.D. Student, primary researcher"
+   },
+   {
+    "title": "Nanostructuring and Composition Engineering of Novel Ferrite Based Permanent Magnets",
+    "href": "research/projects/nanostructuring-and-composition-engineering-of-novel-ferrite.html",
+    "status": "Just starting",
+    "role": "PhD student"
+   }
+  ],
+  "dolendra-karki": [
+   {
+    "title": "Fiber Optics and Laser Heated Pedestal Growth System",
+    "href": "research/projects/fiber-optics-and-laser-heated-pedestal-growth-system.html",
+    "status": "",
+    "role": "Primary Researcher"
+   }
+  ],
+  "pengdi-zhang": [
+   {
+    "title": "Guided Wave Inspection and Imaging using Distributed Fiber-Optic Sensors",
+    "href": "research/projects/guided-wave-inspection-and-imaging-using-distributed-fiber-o.html",
+    "status": "Ongoing",
+    "role": "PhD Alumini"
+   },
+   {
+    "title": "Urban Dark Fiber Sensing Across Pittsburgh",
+    "href": "research/projects/urban-dark-fiber-sensing-across-pittsburgh.html",
+    "status": "Ongoing",
+    "role": "PhD alumnus"
+   }
+  ],
+  "devika-mohan": [
+   {
+    "title": "Hybrid Distributed pH, CO2, Temperature, and Acoustic Sensing for Monitoring and Verification of Marine Carbon Dioxide Removal Applications",
+    "href": "research/projects/hybrid-distributed-ph-co2-temperature-and-acoustic-sensing-f.html",
+    "status": "",
+    "role": "Student Participant"
+   }
+  ],
+  "jahid-inam-chowdhury": [
+   {
+    "title": "Hybrid Distributed pH, CO2, Temperature, and Acoustic Sensing for Monitoring and Verification of Marine Carbon Dioxide Removal Applications",
+    "href": "research/projects/hybrid-distributed-ph-co2-temperature-and-acoustic-sensing-f.html",
+    "status": "",
+    "role": "Student Participant"
+   }
+  ],
+  "tulika-khanikar": [
+   {
+    "title": "Hybrid Distributed pH, CO2, Temperature, and Acoustic Sensing for Monitoring and Verification of Marine Carbon Dioxide Removal Applications",
+    "href": "research/projects/hybrid-distributed-ph-co2-temperature-and-acoustic-sensing-f.html",
+    "status": "",
+    "role": "Faculty / Research Participant"
+   }
+  ],
+  "azhagu-devathai": [
+   {
+    "title": "Innovative Magnetic Material Solutions For Navy High-frequency Power Systems",
+    "href": "research/projects/innovative-magnetic-material-solutions-for-navy-high-frequen.html",
+    "status": "Ongoing",
+    "role": "PhD student"
+   }
+  ],
+  "jun-young-hong": [
+   {
+    "title": "Laser-Heated Pedestal Growth of Single-Crystal Fibers for Magnetic Field Sensing",
+    "href": "research/projects/laser-heated-pedestal-growth-of-single-crystal-fibers-for-ma.html",
+    "status": "Ongoing",
+    "role": "PhD Candidate"
+   },
+   {
+    "title": "Magnetic Nanoparticle Coated Optical Fibers for Magnetic Field Sensing",
+    "href": "research/projects/magnetic-nanoparticle-coated-optical-fibers-for-magnetic-fie.html",
+    "status": "Ongoing",
+    "role": "PhD Candidate"
+   },
+   {
+    "title": "Quantum Sensing with NV Centers in Diamond",
+    "href": "research/projects/quantum-sensing-with-nv-centers-in-diamond.html",
+    "status": "Ongoing",
+    "role": "PhD Candidate"
+   }
+  ],
+  "suraj-mullurkara": [
+   {
+    "title": "Soft Magnetic Ferrites for Next-Generation Power Electronic Applications",
+    "href": "research/projects/soft-magnetic-ferrites-for-next-generation-power-electronic-.html",
+    "status": "",
+    "role": "Primary Researcher"
+   }
+  ],
+  "ahmed-talaat": [
+   {
+    "title": "Thermal Processing and Characterization of Soft Magnetic Nanocomposites",
+    "href": "research/projects/thermal-processing-and-characterization-of-soft-magnetic-nan.html",
+    "status": "",
+    "role": "Primary Researcher"
+   }
+  ]
+ }
+}

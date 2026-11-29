@@ -24,7 +24,7 @@
 	<link rel="preconnect" href="https://fonts.googleapis.com" />
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Inter:wght@400;600;700&amp;family=IBM+Plex+Mono:wght@400;600&amp;display=swap" />
-	<link rel="stylesheet" href="../assets/css/lab.css?v=13" />
+	<link rel="stylesheet" href="../assets/css/lab.css?v=26" />
 	<script>document.documentElement.classList.remove('no-js');</script>
 </head>
 <body>
@@ -46,12 +46,11 @@
 		<li><a href="../index.html">Home</a></li>
 		<li><a href="../index.html#T1">News</a></li>
 		<li>
-			<a href="#">Research</a>
+			<a href="../research.html">Research</a>
 			<ul class="nav__sub">
-				<li><a href="../magnetics.html">Power Magnetic Materials</a></li>
-				<li><a href="../sensors.html">Optical Thin-Films for Fiber Optic Sensors</a></li>
-				<li><a href="#">Applied Electromagnetic &amp; Microwave Materials</a></li>
-				<li><a href="#">Thermal Energy Conversion and Management</a></li>
+				<li><a href="../research.html">Research Overview</a></li>
+				<li><a href="../research.html#magnetics">Magnetic Materials &amp; Power Conversion</a></li>
+				<li><a href="../research.html#photonics">Photonic Materials &amp; Fiber Optic Sensing</a></li>
 			</ul>
 		</li>
 		<li>
@@ -96,6 +95,10 @@
 			</aside>
 			<div class="prose reveal">
 				<p>Jacob received his B.S. in Electrical Engineering and is currently pursuing a M.S. in Electrical and Computer Engineering, both at the University of Pittsburgh. His previous work includes working as a co-op intern at Mosebach Manufacturing Company, where he assisted in the design and testing of low to medium voltage loadbank systems, and being an undergraduate researcher for the temperature and chemical low-cost interrogator system. His current work includes continued optimization of said interrogator system, development of a low-cost temperature and acoustic fiber sensing interrogator, and an energy harvesting system capable of tapping into grid power for on-grid deployment. His background activities include be a graduate teaching assistant for the ECE department and a undergraduate research mentor.</p>
+				<!-- PROJECTS. Filled in automatically from the research pages by
+				     assets/js/member-projects.js. Do not list projects by hand here:
+				     add the person to the project page instead. -->
+				<div data-member-projects></div>
 			</div>
 		</div>
 	</div>
@@ -132,6 +135,7 @@
 	</div>
 </footer>
 
-<script src="../assets/js/lab.js?v=13" defer></script>
+<script src="../assets/js/member-projects.js?v=1" defer></script>
+<script src="../assets/js/lab.js?v=26" defer></script>
 </body>
 </html>

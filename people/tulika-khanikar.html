@@ -24,7 +24,7 @@
 	<link rel="preconnect" href="https://fonts.googleapis.com" />
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Inter:wght@400;600;700&amp;family=IBM+Plex+Mono:wght@400;600&amp;display=swap" />
-	<link rel="stylesheet" href="../assets/css/lab.css?v=13" />
+	<link rel="stylesheet" href="../assets/css/lab.css?v=26" />
 	<script>document.documentElement.classList.remove('no-js');</script>
 </head>
 <body>
@@ -46,12 +46,11 @@
 		<li><a href="../index.html">Home</a></li>
 		<li><a href="../index.html#T1">News</a></li>
 		<li>
-			<a href="#">Research</a>
+			<a href="../research.html">Research</a>
 			<ul class="nav__sub">
-				<li><a href="../magnetics.html">Power Magnetic Materials</a></li>
-				<li><a href="../sensors.html">Optical Thin-Films for Fiber Optic Sensors</a></li>
-				<li><a href="#">Applied Electromagnetic &amp; Microwave Materials</a></li>
-				<li><a href="#">Thermal Energy Conversion and Management</a></li>
+				<li><a href="../research.html">Research Overview</a></li>
+				<li><a href="../research.html#magnetics">Magnetic Materials &amp; Power Conversion</a></li>
+				<li><a href="../research.html#photonics">Photonic Materials &amp; Fiber Optic Sensing</a></li>
 			</ul>
 		</li>
 		<li>
@@ -96,6 +95,10 @@
 			</aside>
 			<div class="prose reveal">
 				<p>Dr. Khanikar was a Visiting Research Associate in the Ohodnicki lab, MEMS Department, University of Pittsburgh. She received her B.Sc. degree in Physics from Dibrugarh University, India in 2014, M.Sc. and Ph.D. degrees from the Department of Physics, Indian Institute of Technology (Indian School of Mines) Dhanbad in the year 2016 and 2022, respectively. Her research expertise and interests include optical fiber sensors functionalized with stimuli responsive materials, fiber optic sensor modelling using FEM, surface plasmon resonance sensing, fiber optic acoustic sensing for pipeline monitoring using NDE methods.</p>
+				<!-- PROJECTS. Filled in automatically from the research pages by
+				     assets/js/member-projects.js. Do not list projects by hand here:
+				     add the person to the project page instead. -->
+				<div data-member-projects></div>
 			</div>
 		</div>
 	</div>
@@ -132,6 +135,7 @@
 	</div>
 </footer>
 
-<script src="../assets/js/lab.js?v=13" defer></script>
+<script src="../assets/js/member-projects.js?v=1" defer></script>
+<script src="../assets/js/lab.js?v=26" defer></script>
 </body>
 </html>

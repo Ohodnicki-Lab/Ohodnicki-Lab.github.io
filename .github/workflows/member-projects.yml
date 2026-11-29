@@ -1,0 +1,44 @@
+# Keeps each person's profile in step with the project pages.
+#
+# Runs whenever anything under research/projects/ is pushed, and on demand from
+# the Actions tab. It rewrites assets/data/projects-by-person.json, which the
+# people pages read. You never edit a people page to add a project.
+#
+# No secrets and nothing to install: it only reads files already in the repo.
+name: Update member projects
+
+on:
+  push:
+    paths:
+      - 'research/projects/**'
+      - 'tools/build_member_projects.py'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Rebuild the index
+        run: python tools/build_member_projects.py
+
+      - name: Commit if anything changed
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          # Stage first: a new file is untracked, and git diff ignores those.
+          git add assets/data/projects-by-person.json
+          if git diff --cached --quiet; then
+            echo "No change."
+            exit 0
+          fi
+          git commit -m "Update member projects from research pages"
+          git push
