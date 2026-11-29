@@ -1,4 +1,4 @@
-/* VERSION: v25 — no band captions, solid menu in map view. If you cannot find the text
+/* VERSION: v26 — projects on member pages. If you cannot find the text
    `subgroup-title` in this file, it is the wrong copy. */
 /* ============================================================
    OHODNICKI LAB — SITE STYLES
@@ -1171,6 +1171,29 @@ body.is-mapmode .pub-tally {
 .roster__name { display: block; font-family: var(--display); font-weight: 700; font-size: 16px; line-height: 1.25; letter-spacing: -0.01em; color: var(--ink); }
 .roster__card:hover .roster__name { color: var(--blue); }
 .roster__role { display: block; margin-top: 2px; font-family: var(--mono); font-size: 11px; letter-spacing: .6px; text-transform: uppercase; color: var(--slate); }
+
+/* --- Projects listed on a person's page --- */
+.mproj { margin-top: var(--huge); padding-top: var(--xl); border-top: 1px solid var(--hairline); }
+.mproj__title {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 19px;
+  letter-spacing: -0.01em;
+  margin: 0 0 var(--md);
+}
+.mproj__list { list-style: none; margin: 0; padding: 0; }
+.mproj__item { padding: var(--sm) 0; border-bottom: 1px solid var(--hairline); }
+.mproj__item:first-child { border-top: 1px solid var(--hairline); }
+.mproj__item a { font-size: 16px; font-weight: 600; }
+.mproj__meta {
+  display: inline;
+  white-space: nowrap;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--slate);
+}
 
 /* --- A single person's page --- */
 .person-page__mail { margin: var(--md) 0 0; font-family: var(--mono); font-size: 13.5px; }

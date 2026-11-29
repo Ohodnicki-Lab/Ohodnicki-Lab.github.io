@@ -35,11 +35,12 @@
           .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
       }
 
+      // The role is already obvious from the person's own title, so only the
+      // project's status is worth repeating here, in brackets.
       var rows = items.map(function (p) {
-        var meta = [p.role, p.status].filter(Boolean).join(' \u00b7 ');
         return '<li class="mproj__item">' +
                  '<a href="../' + esc(p.href) + '">' + esc(p.title) + '</a>' +
-                 (meta ? '<span class="mproj__meta">' + esc(meta) + '</span>' : '') +
+                 (p.status ? ' <span class="mproj__meta">(' + esc(p.status) + ')</span>' : '') +
                '</li>';
       }).join('');
 
