@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-02",
+ "generated": "2027-01-01",
  "source": "OpenAlex",
  "author": {
   "name": "Paul Richard Ohodnicki",
   "orcid": "https://orcid.org/0000-0003-2115-0692",
   "openalex": "https://openalex.org/A5037367490",
-  "works_count": 480,
-  "cited_by_count": 11210
+  "works_count": 493,
+  "cited_by_count": 11454
  },
- "count": 475,
+ "count": 490,
  "items": [
   {
    "id": "W7133558840",
@@ -26,7 +26,7 @@
    "url": "https://doi.org/10.1021/acs.cgd.5c01776",
    "oa": true,
    "oa_url": "https://doi.org/10.1021/acs.cgd.5c01776",
-   "cited_by": 3,
+   "cited_by": 4,
    "topics": [
     "single-crystal-fibers",
     "quantum-sensing"
@@ -155,7 +155,7 @@
     "Ruishu Feng Wright",
     "Paul Richard Ohodnicki"
    ],
-   "venue": "Journal of Physics Conference Series",
+   "venue": "Journal of Physics: Conference Series",
    "year": 2026,
    "type": "conference-paper",
    "doi": "https://doi.org/10.1088/1742-6596/3341/1/012089",
@@ -176,12 +176,12 @@
     "Enrico Sarcinelli",
     "Shovan Raj Shrestha",
     "Khurram Naeem",
-    "Sandeep Bukka",
+    "Sandeep Reddy Bukka",
     "Pengdi Zhang",
     "Ruishu Feng Wright",
     "Paul Richard Ohodnicki"
    ],
-   "venue": "Journal of Physics Conference Series",
+   "venue": "Journal of Physics: Conference Series",
    "year": 2026,
    "type": "conference-paper",
    "doi": "https://doi.org/10.1088/1742-6596/3341/1/012141",
@@ -202,7 +202,7 @@
     "Dolendra Karki",
     "Paul Richard Ohodnicki"
    ],
-   "venue": "Journal of Physics Conference Series",
+   "venue": "Journal of Physics: Conference Series",
    "year": 2026,
    "type": "conference-paper",
    "doi": "https://doi.org/10.1088/1742-6596/3341/1/012028",
@@ -270,10 +270,8 @@
    "title": "Engineering Core-Clad Structures in Single-Crystal Sapphire Fibers via Dopant Segregation",
    "authors": [
     "Dolendra Karki",
-    "USDOE Office of Fossil Energy (FE)",
-    "USDOE Office of Fossil Energy (FE)",
-    "Gary R. Lander",
-    "Jun Hong",
+    "USDOE Office of Fossil Energy and Carbon Management (FECM)",
+    "Office of Carbon Management (FE-20) USDOE Office of Fossil Energy and Carbon Management (FECM)",
     "Paul Richard Ohodnicki",
     "Michael Buric"
    ],
@@ -294,10 +292,8 @@
    "title": "AI/ML-Enabled Advanced Distributed Optical Fiber Sensors",
    "authors": [
     "Nageswara R. Lalam",
-    "USDOE Office of Fossil Energy (FE)",
-    "USDOE Office of Fossil Energy (FE)",
-    "Hari Datta Bhatta",
-    "Sandeep Bukka",
+    "USDOE Office of Fossil Energy and Carbon Management (FECM)",
+    "Office of Resource Sustainability (FE-30) USDOE Office of Fossil Energy and Carbon Management (FECM)",
     "Matthew M. Brister",
     "Pengdi Zhang",
     "Paul Richard Ohodnicki",
@@ -384,7 +380,7 @@
     "David M. Battaglia",
     "Yuhua Duan"
    ],
-   "venue": "Academia quantum.",
+   "venue": "Academia Quantum",
    "year": 2026,
    "type": "article",
    "doi": "https://doi.org/10.20935/acadquant8142",
@@ -403,7 +399,7 @@
     "Hessam Babaee",
     "Abhishek Venketeswaran",
     "Enrico Sarcinelli",
-    "Sandeep Bukka",
+    "Sandeep Reddy Bukka",
     "Nageswara R. Lalam",
     "Ruishu Feng Wright",
     "Paul Richard Ohodnicki"
@@ -430,7 +426,7 @@
     "Hessam Babaee",
     "Abhishek Venketeswaran",
     "Enrico Sarcinelli",
-    "Sandeep Bukka",
+    "Sandeep Reddy Bukka",
     "Nageswara R. Lalam",
     "Ruishu Feng Wright",
     "Paul Richard Ohodnicki"
@@ -453,7 +449,7 @@
     "Hessam Babaee",
     "Enrico Sarcinelli",
     "Abhishek Venketeswaran",
-    "Sandeep Bukka",
+    "Sandeep Reddy Bukka",
     "Ruishu Wright",
     "Paul Richard Ohodnicki"
    ],
@@ -488,7 +484,7 @@
    "url": "https://doi.org/10.1038/s41524-025-01598-2",
    "oa": true,
    "oa_url": "https://www.nature.com/articles/s41524-025-01598-2.pdf",
-   "cited_by": 29,
+   "cited_by": 32,
    "topics": [
     "ferrites-nanocomposites",
     "magnetic-characterization",
@@ -501,7 +497,7 @@
    "authors": [
     "Nageswara R. Lalam",
     "Hari Datta Bhatta",
-    "Sandeep Bukka",
+    "Sandeep Reddy Bukka",
     "Pengdi Zhang",
     "Nathan A. Diemler",
     "Alexander J. Shumski",
@@ -516,7 +512,7 @@
    "url": "https://doi.org/10.1109/tim.2025.3547114",
    "oa": true,
    "oa_url": "https://doi.org/10.1109/tim.2025.3547114",
-   "cited_by": 13,
+   "cited_by": 14,
    "topics": [
     "infrastructure-monitoring",
     "chemical-sensing",
@@ -541,11 +537,37 @@
    "doi": "https://doi.org/10.1016/j.jallcom.2025.182487",
    "url": "https://doi.org/10.1016/j.jallcom.2025.182487",
    "oa": true,
-   "oa_url": "https://doi.org/10.1016/j.jallcom.2025.182487",
-   "cited_by": 9,
+   "oa_url": "https://www.sciencedirect.com/science/article/pii/S0925838825040484/pdf",
+   "cited_by": 10,
    "topics": [
     "ferrites-nanocomposites",
     "magnetic-characterization"
+   ]
+  },
+  {
+   "id": "W4416824737",
+   "title": "Location-dependent noise modeling: bridging the gap between simulated and experimental guided wave data in fiber optic pipeline monitoring",
+   "authors": [
+    "Pengdi Zhang",
+    "Khurram Naeem",
+    "Enrico Sarcinelli",
+    "Abhishek Venketeswaran",
+    "Sandeep Reddy Bukka",
+    "Nageswara R. Lalam",
+    "Ruishu Feng Wright",
+    "Paul Richard Ohodnicki"
+   ],
+   "venue": "Structural Health Monitoring",
+   "year": 2025,
+   "type": "article",
+   "doi": "https://doi.org/10.1177/14759217251382956",
+   "url": "https://doi.org/10.1177/14759217251382956",
+   "oa": false,
+   "oa_url": "",
+   "cited_by": 4,
+   "topics": [
+    "infrastructure-monitoring",
+    "acoustic-sensing"
    ]
   },
   {
@@ -568,32 +590,32 @@
    "url": "https://doi.org/10.3390/nano15201541",
    "oa": true,
    "oa_url": "https://www.mdpi.com/2079-4991/15/20/1541/pdf?version=1760090524",
-   "cited_by": 5,
+   "cited_by": 4,
    "topics": [
     "optical-thin-films"
    ]
   },
   {
-   "id": "W4416824737",
-   "title": "Location-dependent noise modeling: bridging the gap between simulated and experimental guided wave data in fiber optic pipeline monitoring",
+   "id": "W4412939752",
+   "title": "No-Core Fiber Based Multipoint Ultrasonic Acoustic Sensors for Energy Infrastructure Monitoring",
    "authors": [
-    "Pengdi Zhang",
     "Khurram Naeem",
+    "Dolendra Karki",
+    "Tulika Khanikar",
+    "Pengdi Zhang",
     "Enrico Sarcinelli",
-    "Abhishek Venketeswaran",
-    "Sandeep Bukka",
     "Nageswara R. Lalam",
     "Ruishu Feng Wright",
     "Paul Richard Ohodnicki"
    ],
-   "venue": "Structural Health Monitoring",
+   "venue": "Journal of Lightwave Technology",
    "year": 2025,
    "type": "article",
-   "doi": "https://doi.org/10.1177/14759217251382956",
-   "url": "https://doi.org/10.1177/14759217251382956",
+   "doi": "https://doi.org/10.1109/jlt.2025.3595534",
+   "url": "https://doi.org/10.1109/jlt.2025.3595534",
    "oa": false,
    "oa_url": "",
-   "cited_by": 3,
+   "cited_by": 4,
    "topics": [
     "infrastructure-monitoring",
     "acoustic-sensing"
@@ -621,32 +643,6 @@
    ]
   },
   {
-   "id": "W4412939752",
-   "title": "No-Core Fiber Based Multipoint Ultrasonic Acoustic Sensors for Energy Infrastructure Monitoring",
-   "authors": [
-    "Khurram Naeem",
-    "Dolendra Karki",
-    "Tulika Khanikar",
-    "Pengdi Zhang",
-    "Enrico Sarcinelli",
-    "Nageswara R. Lalam",
-    "Ruishu Feng Wright",
-    "Paul Richard Ohodnicki"
-   ],
-   "venue": "Journal of Lightwave Technology",
-   "year": 2025,
-   "type": "article",
-   "doi": "https://doi.org/10.1109/jlt.2025.3595534",
-   "url": "https://doi.org/10.1109/jlt.2025.3595534",
-   "oa": false,
-   "oa_url": "",
-   "cited_by": 3,
-   "topics": [
-    "infrastructure-monitoring",
-    "acoustic-sensing"
-   ]
-  },
-  {
    "id": "W4409991635",
    "title": "Extreme Temperature Permeability Engineered Soft Magnetics",
    "authors": [
@@ -664,6 +660,27 @@
    "cited_by": 3,
    "topics": [
     "magnetic-characterization"
+   ]
+  },
+  {
+   "id": "W7116881320",
+   "title": "First principles based investigation of magnetic dilution effect on spin ordering in spinel Ni1−xZnxFe2O4 crystal",
+   "authors": [
+    "Ying Fang",
+    "Paul Richard Ohodnicki",
+    "Guofeng Wang"
+   ],
+   "venue": "Acta Materialia",
+   "year": 2025,
+   "type": "article",
+   "doi": "https://doi.org/10.1016/j.actamat.2025.121862",
+   "url": "https://doi.org/10.1016/j.actamat.2025.121862",
+   "oa": false,
+   "oa_url": "",
+   "cited_by": 2,
+   "topics": [
+    "ferrites-nanocomposites",
+    "magnetics-computation"
    ]
   },
   {
@@ -711,24 +728,23 @@
    ]
   },
   {
-   "id": "W7116881320",
-   "title": "First principles based investigation of magnetic dilution effect on spin ordering in spinel Ni1−xZnxFe2O4 crystal",
+   "id": "W4409992247",
+   "title": "Enhancing Behind-the-Meter Visibility of grid edge PV Systems and Electric Vehicle Charging Loads through Integration of Compact Low-Cost Sensors",
    "authors": [
-    "Ying Fang",
+    "Mehrnaz Madadi",
     "Paul Richard Ohodnicki",
-    "Guofeng Wang"
+    "Subhashish Bhattacharya"
    ],
-   "venue": "Acta Materialia",
+   "venue": "Conference proceedings/Conference proceedings - IEEE Applied Power Electronics Conference and Exposition",
    "year": 2025,
-   "type": "article",
-   "doi": "https://doi.org/10.1016/j.actamat.2025.121862",
-   "url": "https://doi.org/10.1016/j.actamat.2025.121862",
+   "type": "conference-paper",
+   "doi": "https://doi.org/10.1109/apec48143.2025.10977290",
+   "url": "https://doi.org/10.1109/apec48143.2025.10977290",
    "oa": false,
    "oa_url": "",
-   "cited_by": 1,
+   "cited_by": 2,
    "topics": [
-    "ferrites-nanocomposites",
-    "magnetics-computation"
+    "power-components"
    ]
   },
   {
@@ -737,7 +753,7 @@
    "authors": [
     "Jeffrey Wuenschell",
     "John Dinh",
-    "Sandeep Bukka",
+    "Sandeep Reddy Bukka",
     "Yang‐Duan Su",
     "Enrico Sarcinelli",
     "Paul Richard Ohodnicki",
@@ -788,7 +804,7 @@
     "Khurram Naeem",
     "Enrico Sarcinelli",
     "Abhishek Venketeswaran",
-    "Sandeep Bukka",
+    "Sandeep Reddy Bukka",
     "Nageswara R. Lalam",
     "Ruishu Feng Wright",
     "Paul Richard Ohodnicki"
@@ -832,7 +848,7 @@
    "id": "W4410846131",
    "title": "Fusion of experiments and simulations for real-time identification of pipeline defects",
    "authors": [
-    "Sandeep Bukka",
+    "Sandeep Reddy Bukka",
     "Nageswara R. Lalam",
     "Pengdi Zhang",
     "Khurram Naeem",
@@ -870,26 +886,6 @@
    "cited_by": 1,
    "topics": [
     "amorphous-nanocrystalline",
-    "power-components"
-   ]
-  },
-  {
-   "id": "W4409992247",
-   "title": "Enhancing Behind-the-Meter Visibility of grid edge PV Systems and Electric Vehicle Charging Loads through Integration of Compact Low-Cost Sensors",
-   "authors": [
-    "Mehrnaz Madadi",
-    "Paul Richard Ohodnicki",
-    "Subhashish Bhattacharya"
-   ],
-   "venue": "Conference proceedings/Conference proceedings - IEEE Applied Power Electronics Conference and Exposition",
-   "year": 2025,
-   "type": "conference-paper",
-   "doi": "https://doi.org/10.1109/apec48143.2025.10977290",
-   "url": "https://doi.org/10.1109/apec48143.2025.10977290",
-   "oa": false,
-   "oa_url": "",
-   "cited_by": 1,
-   "topics": [
     "power-components"
    ]
   },
@@ -1010,6 +1006,30 @@
    ]
   },
   {
+   "id": "W4410846050",
+   "title": "Low-cost multi-channel fiber optic interrogator for electric power grid applications",
+   "authors": [
+    "Heather M. Phillips",
+    "Yang‐Duan Su",
+    "Jacob Jones",
+    "Jeffrey Wuenschell",
+    "Brandon M. Grainger",
+    "Paul Richard Ohodnicki"
+   ],
+   "venue": "Optical Waveguide and Laser Sensors",
+   "year": 2025,
+   "type": "conference-abstract",
+   "doi": "https://doi.org/10.1117/12.3053537",
+   "url": "https://doi.org/10.1117/12.3053537",
+   "oa": false,
+   "oa_url": "",
+   "cited_by": 0,
+   "topics": [
+    "power-components",
+    "interrogators"
+   ]
+  },
+  {
    "id": "W4410846123",
    "title": "Numerical investigation of distributed fiber optic sensor installations for flexural guided wave-based NDE",
    "authors": [
@@ -1038,14 +1058,11 @@
    "title": "From Quantum to Classical: Sensing Materials, Methods, and Platforms for Energy",
    "authors": [
     "Scott E. Crawford",
-    "USDOE Office of Fossil Energy (FE)",
-    "USDOE Office of Fossil Energy (FE)",
-    "USDOE Office of Fossil Energy (FE)",
     "Hari P. Paudel",
     "Gary R. Lander",
     "Madhava Syamlal",
     "Yueh‐Lin Lee",
-    "Roman Shugayev",
+    "Roman A. Shugayev",
     "Ping Lu",
     "Paul Richard Ohodnicki",
     "Darren Mollot",
@@ -1056,30 +1073,8 @@
    "type": "report",
    "doi": "https://doi.org/10.2172/2570674",
    "url": "https://doi.org/10.2172/2570674",
-   "oa": false,
-   "oa_url": "",
-   "cited_by": 0,
-   "topics": []
-  },
-  {
-   "id": "W4415105933",
-   "title": "Optical sensing of magnetic fields using magnetically sensitive materials",
-   "authors": [
-    "Paul Richard Ohodnicki",
-    "Derek Lau",
-    "Jagannath Devkota",
-    "Michael McHenry",
-    "Alex Leary",
-    "Richard Beddingfield",
-    "Buric Michael"
-   ],
-   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
-   "year": 2025,
-   "type": "article",
-   "doi": "",
-   "url": "https://www.osti.gov/servlets/purl/2541824",
    "oa": true,
-   "oa_url": "https://www.osti.gov/servlets/purl/2541824",
+   "oa_url": "https://www.osti.gov/biblio/2570674",
    "cited_by": 0,
    "topics": []
   },
@@ -1110,7 +1105,7 @@
    "id": "W4409712535",
    "title": "Fusion of Experiments and Simulations for Real-Time Identification of Pipeline Defects",
    "authors": [
-    "Sandeep Bukka",
+    "Sandeep Reddy Bukka",
     "Nageswara R. Lalam",
     "Pengdi Zhang",
     "Khurram Naeem",
@@ -1205,10 +1200,10 @@
     "Subhashish Bhattacharya",
     "Yang‐Duan Su",
     "Paul Richard Ohodnicki",
-    "Ganapathi Subramania",
+    "Ganapathi Subramanian Subramania",
     "Jamin Ryan Pillars",
-    "Todd Monson",
-    "Nicholas S. Gurule"
+    "Todd Charles Monson",
+    "Nicholas Sonny Gurule"
    ],
    "venue": "IEEE PES Grid Edge Technologies Conference & Exposition (Grid Edge)",
    "year": 2025,
@@ -1230,7 +1225,7 @@
     "Khurram Naeem",
     "Enrico Sarcinelli",
     "Abhishek Venketeswaran",
-    "Sandeep Bukka",
+    "Sandeep Reddy Bukka",
     "Nageswara R. Lalam",
     "Ruishu Feng Wright",
     "Paul Richard Ohodnicki"
@@ -1265,7 +1260,7 @@
    "url": "https://doi.org/10.1021/acsami.4c06498",
    "oa": true,
    "oa_url": "https://doi.org/10.1021/acsami.4c06498",
-   "cited_by": 52,
+   "cited_by": 55,
    "topics": [
     "ferrites-nanocomposites"
    ]
@@ -1275,7 +1270,7 @@
    "title": "Achieving precise multiparameter measurements with distributed optical fiber sensor using wavelength diversity and deep neural networks",
    "authors": [
     "Nageswara R. Lalam",
-    "Sandeep Bukka",
+    "Sandeep Reddy Bukka",
     "Hari Datta Bhatta",
     "Michael Buric",
     "Paul Richard Ohodnicki",
@@ -1288,7 +1283,7 @@
    "url": "https://doi.org/10.1038/s44172-024-00274-5",
    "oa": true,
    "oa_url": "https://doi.org/10.1038/s44172-024-00274-5",
-   "cited_by": 40,
+   "cited_by": 46,
    "topics": [
     "photonics-computation"
    ]
@@ -1314,7 +1309,7 @@
    "url": "https://doi.org/10.1002/admt.202302057",
    "oa": false,
    "oa_url": "",
-   "cited_by": 21,
+   "cited_by": 22,
    "topics": []
   },
   {
@@ -1361,7 +1356,7 @@
    "url": "https://doi.org/10.1063/5.0222253",
    "oa": true,
    "oa_url": "https://doi.org/10.1063/5.0222253",
-   "cited_by": 16,
+   "cited_by": 18,
    "topics": [
     "infrastructure-monitoring"
    ]
@@ -1385,11 +1380,62 @@
    "url": "https://doi.org/10.1109/jsen.2024.3454569",
    "oa": false,
    "oa_url": "",
-   "cited_by": 10,
+   "cited_by": 11,
    "topics": [
     "ferrites-nanocomposites",
     "chemical-sensing",
     "temperature-sensing"
+   ]
+  },
+  {
+   "id": "W4404650764",
+   "title": "AC Magnetometry Using Nano-ferrofluid Cladded Multimode Interferometric Fiber Optic Sensors for Power Grid Monitoring Applications",
+   "authors": [
+    "Dolendra Karki",
+    "Tulika Khanikar",
+    "Suraj Venkateshwaran Mullurkara",
+    "Khurram Naeem",
+    "Jun Young Hong",
+    "Paul Richard Ohodnicki"
+   ],
+   "venue": "ACS Applied Nano Materials",
+   "year": 2024,
+   "type": "article",
+   "doi": "https://doi.org/10.1021/acsanm.4c04912",
+   "url": "https://doi.org/10.1021/acsanm.4c04912",
+   "oa": true,
+   "oa_url": "https://doi.org/10.1021/acsanm.4c04912",
+   "cited_by": 8,
+   "topics": [
+    "magnetic-characterization",
+    "power-components"
+   ]
+  },
+  {
+   "id": "W4399423420",
+   "title": "Pipeline damage detection using multimode fiber-optic acoustic sensor and ultrasonic guided waves",
+   "authors": [
+    "Khurram Naeem",
+    "Pengdi Zhang",
+    "Enrico Sarcinelli",
+    "Dolendra Karki",
+    "Tulika Khanikar",
+    "Yang‐Duan Su",
+    "Nageswara R. Lalam",
+    "Ruishu Feng Wright",
+    "Paul Richard Ohodnicki"
+   ],
+   "venue": "Optical Waveguide and Laser Sensors",
+   "year": 2024,
+   "type": "conference-paper",
+   "doi": "https://doi.org/10.1117/12.3013838",
+   "url": "https://doi.org/10.1117/12.3013838",
+   "oa": false,
+   "oa_url": "",
+   "cited_by": 8,
+   "topics": [
+    "infrastructure-monitoring",
+    "acoustic-sensing"
    ]
   },
   {
@@ -1414,30 +1460,6 @@
    ]
   },
   {
-   "id": "W4404650764",
-   "title": "AC Magnetometry Using Nano-ferrofluid Cladded Multimode Interferometric Fiber Optic Sensors for Power Grid Monitoring Applications",
-   "authors": [
-    "Dolendra Karki",
-    "Tulika Khanikar",
-    "Suraj Venkateshwaran Mullurkara",
-    "Khurram Naeem",
-    "Jun Young Hong",
-    "Paul Richard Ohodnicki"
-   ],
-   "venue": "ACS Applied Nano Materials",
-   "year": 2024,
-   "type": "article",
-   "doi": "https://doi.org/10.1021/acsanm.4c04912",
-   "url": "https://doi.org/10.1021/acsanm.4c04912",
-   "oa": true,
-   "oa_url": "https://doi.org/10.1021/acsanm.4c04912",
-   "cited_by": 7,
-   "topics": [
-    "magnetic-characterization",
-    "power-components"
-   ]
-  },
-  {
    "id": "W4396244089",
    "title": "Distributed optical fiber sensor systems: application to natural gas pipeline monitoring",
    "authors": [
@@ -1458,33 +1480,6 @@
    "topics": [
     "infrastructure-monitoring",
     "chemical-sensing"
-   ]
-  },
-  {
-   "id": "W4399423420",
-   "title": "Pipeline damage detection using multimode fiber-optic acoustic sensor and ultrasonic guided waves",
-   "authors": [
-    "Khurram Naeem",
-    "Pengdi Zhang",
-    "Enrico Sarcinelli",
-    "Dolendra Karki",
-    "Tulika Khanikar",
-    "Yang‐Duan Su",
-    "Nageswara R. Lalam",
-    "Ruishu Feng Wright",
-    "Paul Richard Ohodnicki"
-   ],
-   "venue": "Optical Waveguide and Laser Sensors",
-   "year": 2024,
-   "type": "conference-paper",
-   "doi": "https://doi.org/10.1117/12.3013838",
-   "url": "https://doi.org/10.1117/12.3013838",
-   "oa": false,
-   "oa_url": "",
-   "cited_by": 7,
-   "topics": [
-    "infrastructure-monitoring",
-    "acoustic-sensing"
    ]
   },
   {
@@ -1520,7 +1515,7 @@
     "Khurram Naeem",
     "Enrico Sarcinelli",
     "Abhishek Venketeswaran",
-    "Sandeep Bukka",
+    "Sandeep Reddy Bukka",
     "Nageswara R. Lalam",
     "Ruishu Feng Wright",
     "Paul Richard Ohodnicki"
@@ -1722,7 +1717,7 @@
    "id": "W4404442441",
    "title": "Reduced Order Model for Guided Wave Propagation on Gas Pipelines to Enable Real-Time Simulation",
    "authors": [
-    "Sandeep Bukka",
+    "Sandeep Reddy Bukka",
     "Nageswara R. Lalam",
     "Pengdi Zhang",
     "Ruishu Feng Wright",
@@ -1745,7 +1740,7 @@
    "id": "W4404512149",
    "title": "Reduced Order Model for Guided Wave Propagation on Gas Pipelines to Enable Real-Time Simulation",
    "authors": [
-    "Sandeep Bukka",
+    "Sandeep Reddy Bukka",
     "Nageswara R. Lalam",
     "Pengdi Zhang",
     "Ruishu Feng Wright",
@@ -1783,30 +1778,24 @@
    "topics": []
   },
   {
-   "id": "W4392492227",
-   "title": "Overview of Quantum Sensing Materials and Techniques for Energy Sector Applications",
+   "id": "W4414495226",
+   "title": "Transformer designs for very high isolation with high coupling",
    "authors": [
-    "Scott E. Crawford",
-    "Hari P. Paudel",
-    "Gary R. Lander",
-    "Madhava Syamlal",
-    "Yueh‐Lin Lee",
-    "Roman Shugayev",
-    "Ping Lu",
-    "Paul Richard Ohodnicki",
-    "Darren Mollot",
-    "Yuhua Duan"
+    "Richard Byron Beddingfield",
+    "Subhashish Bhattacharya",
+    "Tsz Sing Wong",
+    "Paul Richard Ohodnicki"
    ],
    "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
    "year": 2024,
-   "type": "conference-paper",
-   "doi": "https://doi.org/10.2172/2426383",
-   "url": "https://doi.org/10.2172/2426383",
+   "type": "other",
+   "doi": "",
+   "url": "https://www.osti.gov/servlets/purl/2542586",
    "oa": true,
-   "oa_url": "http://dx.doi.org/10.2172/2426383",
+   "oa_url": "https://www.osti.gov/servlets/purl/2542586",
    "cited_by": 0,
    "topics": [
-    "quantum-sensing"
+    "power-components"
    ]
   },
   {
@@ -1873,25 +1862,46 @@
    "topics": []
   },
   {
-   "id": "W4391557231",
-   "title": "Distributed fiber-optic sensor network for sensing the corrosion onset and quantification",
+   "id": "W7137493243",
+   "title": "Axial flux motor",
    "authors": [
+    "Satoru Simizu",
     "Paul Richard Ohodnicki",
-    "Ping Lu",
-    "Ruishu Wright",
-    "Jagannath Devkota"
+    "Michael Edward McHenry"
    ],
    "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
    "year": 2024,
-   "type": "article",
+   "type": "other",
    "doi": "",
-   "url": "https://www.osti.gov/biblio/2222175",
+   "url": "https://www.osti.gov/biblio/2541970",
    "oa": true,
-   "oa_url": "https://www.osti.gov/biblio/2222175",
+   "oa_url": "https://www.osti.gov/servlets/purl/2541970",
    "cited_by": 0,
    "topics": [
-    "infrastructure-monitoring"
+    "power-components"
    ]
+  },
+  {
+   "id": "W4415105933",
+   "title": "Optical sensing of magnetic fields using magnetically sensitive materials",
+   "authors": [
+    "Paul Richard Ohodnicki",
+    "Derek Lau",
+    "Jagannath Devkota",
+    "Michael McHenry",
+    "Alex Leary",
+    "Richard Byron Beddingfield",
+    "Buric Michael"
+   ],
+   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+   "year": 2024,
+   "type": "other",
+   "doi": "",
+   "url": "https://www.osti.gov/servlets/purl/2541824",
+   "oa": true,
+   "oa_url": "https://www.osti.gov/servlets/purl/2541824",
+   "cited_by": 0,
+   "topics": []
   },
   {
    "id": "W4400078535",
@@ -1938,7 +1948,7 @@
    "url": "https://doi.org/10.1038/s41598-023-41338-4",
    "oa": true,
    "oa_url": "https://www.nature.com/articles/s41598-023-41338-4.pdf",
-   "cited_by": 45,
+   "cited_by": 48,
    "topics": [
     "infrastructure-monitoring"
    ]
@@ -1950,7 +1960,7 @@
     "Hari P. Paudel",
     "Scott E. Crawford",
     "Yueh‐Lin Lee",
-    "Roman Shugayev",
+    "Roman A. Shugayev",
     "Michael Niklaus Leuenberger",
     "Madhava Syamlal",
     "Paul Richard Ohodnicki",
@@ -1964,8 +1974,8 @@
    "doi": "https://doi.org/10.1002/qute.202300096",
    "url": "https://doi.org/10.1002/qute.202300096",
    "oa": true,
-   "oa_url": "https://doi.org/10.1002/qute.202300096",
-   "cited_by": 31,
+   "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/qute.202300096",
+   "cited_by": 32,
    "topics": []
   },
   {
@@ -1987,7 +1997,7 @@
    "url": "https://doi.org/10.1364/oe.498141",
    "oa": true,
    "oa_url": "https://doi.org/10.1364/oe.498141",
-   "cited_by": 18,
+   "cited_by": 19,
    "topics": []
   },
   {
@@ -2008,7 +2018,7 @@
    "url": "https://doi.org/10.3390/s23125410",
    "oa": true,
    "oa_url": "https://www.mdpi.com/1424-8220/23/12/5410/pdf?version=1686138515",
-   "cited_by": 16,
+   "cited_by": 18,
    "topics": [
     "infrastructure-monitoring",
     "chemical-sensing"
@@ -2089,7 +2099,7 @@
     "Ki‐Joong Kim",
     "Jeffrey T. Culp",
     "Jeffrey Wuenschell",
-    "Roman Shugayev",
+    "Roman A. Shugayev",
     "Paul Richard Ohodnicki",
     "Ali Kemal Sekizkardes"
    ],
@@ -2104,6 +2114,28 @@
    "topics": [
     "optical-thin-films",
     "chemical-sensing"
+   ]
+  },
+  {
+   "id": "W4380449882",
+   "title": "TiO2-coated optical fibers for distributed pH monitoring at high pressures and temperatures",
+   "authors": [
+    "Alexander J. Shumski",
+    "Nathan A. Diemler",
+    "Jeffrey Wuenschell",
+    "Paul Richard Ohodnicki",
+    "Ruishu Feng Wright"
+   ],
+   "venue": "Optical Waveguide and Laser Sensors",
+   "year": 2023,
+   "type": "conference-paper",
+   "doi": "https://doi.org/10.1117/12.2663620",
+   "url": "https://doi.org/10.1117/12.2663620",
+   "oa": false,
+   "oa_url": "",
+   "cited_by": 7,
+   "topics": [
+    "temperature-sensing"
    ]
   },
   {
@@ -2126,6 +2158,31 @@
    "cited_by": 7,
    "topics": [
     "magnetic-characterization"
+   ]
+  },
+  {
+   "id": "W4380450111",
+   "title": "Machine learning data analytics based on distributed fiber sensors for pipeline feature detection",
+   "authors": [
+    "Pengdi Zhang",
+    "Abhishek Venketeswaran",
+    "Sandeep Reddy Bukka",
+    "Enrico Sarcinelli",
+    "Nageswara R. Lalam",
+    "Ruishu Feng Wright",
+    "Paul Richard Ohodnicki"
+   ],
+   "venue": "Optical Waveguide and Laser Sensors",
+   "year": 2023,
+   "type": "conference-abstract",
+   "doi": "https://doi.org/10.1117/12.2663225",
+   "url": "https://doi.org/10.1117/12.2663225",
+   "oa": false,
+   "oa_url": "",
+   "cited_by": 7,
+   "topics": [
+    "infrastructure-monitoring",
+    "photonics-computation"
    ]
   },
   {
@@ -2157,7 +2214,7 @@
    "title": "Utilizing Smart Inverter Virtual-Sensor Nodes for Enhanced Behind-the-Meter Visibility in High PV Penetration Distribution Feeders",
    "authors": [
     "Mehrnaz Madadi",
-    "Richard Beddingfield",
+    "Richard Byron Beddingfield",
     "Paul Richard Ohodnicki",
     "Subhashish Bhattacharya"
    ],
@@ -2214,25 +2271,30 @@
    ]
   },
   {
-   "id": "W4380449882",
-   "title": "TiO2-coated optical fibers for distributed pH monitoring at high pressures and temperatures",
+   "id": "W4380450249",
+   "title": "High-sensitivity distributed pipelines infrastructure monitoring with internal deployed fibers and Rayleigh enhancement",
    "authors": [
-    "Alexander J. Shumski",
-    "Nathan A. Diemler",
-    "Jeffrey Wuenschell",
-    "Paul Richard Ohodnicki",
-    "Ruishu Feng Wright"
+    "Khurram Naeem",
+    "Nageswara R. Lalam",
+    "Dolendra Karki",
+    "Tulika Khanikar",
+    "Ruishu Feng Wright",
+    "A. Gillooly",
+    "Kent Weisenberg",
+    "Ping Lu",
+    "Paul S. Westbrook",
+    "Paul Richard Ohodnicki"
    ],
    "venue": "Optical Waveguide and Laser Sensors",
    "year": 2023,
-   "type": "conference-paper",
-   "doi": "https://doi.org/10.1117/12.2663620",
-   "url": "https://doi.org/10.1117/12.2663620",
+   "type": "conference-abstract",
+   "doi": "https://doi.org/10.1117/12.2665058",
+   "url": "https://doi.org/10.1117/12.2665058",
    "oa": false,
    "oa_url": "",
    "cited_by": 6,
    "topics": [
-    "temperature-sensing"
+    "infrastructure-monitoring"
    ]
   },
   {
@@ -2241,7 +2303,7 @@
    "authors": [
     "Ritwik Chattopadhyay",
     "Paul Richard Ohodnicki",
-    "Richard Beddingfield",
+    "Richard Byron Beddingfield",
     "Shubham Dhiman",
     "Subhashish Bhattacharya"
    ],
@@ -2355,6 +2417,25 @@
    ]
   },
   {
+   "id": "W4378085860",
+   "title": "Investigation of Goubau Wave Propagation on Large Pipes for Sensing Applications",
+   "authors": [
+    "David W. Greve",
+    "Jagannath Devkota",
+    "Paul Richard Ohodnicki",
+    "Ruishu Feng Wright"
+   ],
+   "venue": "Sensors",
+   "year": 2023,
+   "type": "article",
+   "doi": "https://doi.org/10.3390/s23114991",
+   "url": "https://doi.org/10.3390/s23114991",
+   "oa": true,
+   "oa_url": "http://dx.doi.org/10.3390/s23114991",
+   "cited_by": 4,
+   "topics": []
+  },
+  {
    "id": "W4390417144",
    "title": "Improving Constant Power Flux Weakening in MnBi Interior Permanent Magnet Traction Motors",
    "authors": [
@@ -2375,25 +2456,6 @@
     "permanent-magnets",
     "power-components"
    ]
-  },
-  {
-   "id": "W4378085860",
-   "title": "Investigation of Goubau Wave Propagation on Large Pipes for Sensing Applications",
-   "authors": [
-    "David W. Greve",
-    "Jagannath Devkota",
-    "Paul Richard Ohodnicki",
-    "Ruishu Feng Wright"
-   ],
-   "venue": "Sensors",
-   "year": 2023,
-   "type": "article",
-   "doi": "https://doi.org/10.3390/s23114991",
-   "url": "https://doi.org/10.3390/s23114991",
-   "oa": true,
-   "oa_url": "http://dx.doi.org/10.3390/s23114991",
-   "cited_by": 3,
-   "topics": []
   },
   {
    "id": "W4386429470",
@@ -2422,11 +2484,11 @@
    "title": "Distributed Hierarchical Sensing and Analytics for Grid-Edge Behind the Meter Visibility and Grid Resilience",
    "authors": [
     "Mehrnaz Madadi",
-    "Richard Beddingfield",
+    "Richard Byron Beddingfield",
     "Subhashish Bhattacharya",
-    "Ganapathi Subramania",
+    "Ganapathi Subramanian Subramania",
     "Jamin Ryan Pillars",
-    "Todd Monson",
+    "Todd Charles Monson",
     "Paul Richard Ohodnicki",
     "Yang‐Duan Su",
     "Dolendra Karki",
@@ -2444,6 +2506,31 @@
    "oa_url": "",
    "cited_by": 2,
    "topics": [
+    "power-components"
+   ]
+  },
+  {
+   "id": "W4386159394",
+   "title": "Trade Study Benchmarking Ferrite and Nanocrystalline Based Medium Frequency Transformer Technology with Numerical Modelling",
+   "authors": [
+    "Mohendro Kumar Ghosh",
+    "Chris Bracken",
+    "Mark A. Juds",
+    "Bharadwaj Reddy Andapally",
+    "Brandon M. Grainger",
+    "Paul Richard Ohodnicki"
+   ],
+   "venue": "IEEE Electric Ship Technologies Symposium (ESTS)",
+   "year": 2023,
+   "type": "conference-paper",
+   "doi": "https://doi.org/10.1109/ests56571.2023.10220567",
+   "url": "https://doi.org/10.1109/ests56571.2023.10220567",
+   "oa": false,
+   "oa_url": "",
+   "cited_by": 2,
+   "topics": [
+    "ferrites-nanocomposites",
+    "amorphous-nanocrystalline",
     "power-components"
    ]
   },
@@ -2473,7 +2560,7 @@
    "title": "Standardization of Core and Component Characterization at the Advanced Magnetics for Power and Energy Development Laboratory",
    "authors": [
     "Chris Bracken",
-    "Richard Beddingfield",
+    "Richard Byron Beddingfield",
     "Mark A. Juds",
     "Bharadwaj Reddy Andapally",
     "Brandon M. Grainger",
@@ -2535,26 +2622,6 @@
    ]
   },
   {
-   "id": "W4296596278",
-   "title": "Microwave diagnostics and passive sensors for pipeline, well-bore, and boiler-tube monitoring",
-   "authors": [
-    "Paul Richard Ohodnicki",
-    "Jagannath Devkota",
-    "David W. Greve"
-   ],
-   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
-   "year": 2023,
-   "type": "article",
-   "doi": "",
-   "url": "https://www.osti.gov/biblio/1840422",
-   "oa": true,
-   "oa_url": "https://www.osti.gov/biblio/1840422",
-   "cited_by": 2,
-   "topics": [
-    "infrastructure-monitoring"
-   ]
-  },
-  {
    "id": "W4389503514",
    "title": "Binder Jet 3d Printing of Mn-Zn Ferrite Soft Magnet Toroidal Cores",
    "authors": [
@@ -2569,10 +2636,10 @@
    "venue": "SSRN Electronic Journal",
    "year": 2023,
    "type": "preprint",
-   "doi": "https://doi.org/10.2139/ssrn.4659508",
-   "url": "https://doi.org/10.2139/ssrn.4659508",
+   "doi": "https://doi.org/10.2139/ssrn.4672911",
+   "url": "https://doi.org/10.2139/ssrn.4672911",
    "oa": true,
-   "oa_url": "https://doi.org/10.2139/ssrn.4659508",
+   "oa_url": "https://doi.org/10.2139/ssrn.4672911",
    "cited_by": 2,
    "topics": [
     "ferrites-nanocomposites",
@@ -2624,31 +2691,6 @@
    "cited_by": 1,
    "topics": [
     "infrastructure-monitoring"
-   ]
-  },
-  {
-   "id": "W4386159394",
-   "title": "Trade Study Benchmarking Ferrite and Nanocrystalline Based Medium Frequency Transformer Technology with Numerical Modelling",
-   "authors": [
-    "Mohendro Kumar Ghosh",
-    "Chris Bracken",
-    "Mark A. Juds",
-    "Bharadwaj Reddy Andapally",
-    "Brandon M. Grainger",
-    "Paul Richard Ohodnicki"
-   ],
-   "venue": "IEEE Electric Ship Technologies Symposium (ESTS)",
-   "year": 2023,
-   "type": "conference-paper",
-   "doi": "https://doi.org/10.1109/ests56571.2023.10220567",
-   "url": "https://doi.org/10.1109/ests56571.2023.10220567",
-   "oa": false,
-   "oa_url": "",
-   "cited_by": 1,
-   "topics": [
-    "ferrites-nanocomposites",
-    "amorphous-nanocrystalline",
-    "power-components"
    ]
   },
   {
@@ -2749,7 +2791,7 @@
     "Hari P. Paudel",
     "Scott E. Crawford",
     "Yueh‐Lin Lee",
-    "Roman Shugayev",
+    "Roman A. Shugayev",
     "Michael Niklaus Leuenberger",
     "Madhava Syamlal",
     "Paul Richard Ohodnicki",
@@ -2766,6 +2808,27 @@
    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/qute.202370101",
    "cited_by": 0,
    "topics": []
+  },
+  {
+   "id": "W4391557231",
+   "title": "Distributed fiber-optic sensor network for sensing the corrosion onset and quantification",
+   "authors": [
+    "Paul Richard Ohodnicki",
+    "Ping Lu",
+    "Ruishu Wright",
+    "Jagannath Devkota"
+   ],
+   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+   "year": 2023,
+   "type": "other",
+   "doi": "",
+   "url": "https://www.osti.gov/biblio/2222175",
+   "oa": true,
+   "oa_url": "https://www.osti.gov/servlets/purl/2222175",
+   "cited_by": 0,
+   "topics": [
+    "infrastructure-monitoring"
+   ]
   },
   {
    "id": "W4386414521",
@@ -2791,47 +2854,6 @@
    ]
   },
   {
-   "id": "W4307610500",
-   "title": "Nanocomposite thin films for optical gas sensing",
-   "authors": [
-    "Paul Richard Ohodnicki",
-    "Thomas D. Brown"
-   ],
-   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
-   "year": 2023,
-   "type": "article",
-   "doi": "",
-   "url": "https://www.osti.gov/biblio/1134060",
-   "oa": true,
-   "oa_url": "https://www.osti.gov/biblio/1134060",
-   "cited_by": 0,
-   "topics": [
-    "ferrites-nanocomposites",
-    "optical-thin-films",
-    "chemical-sensing"
-   ]
-  },
-  {
-   "id": "W4311647651",
-   "title": "Distributed sensing of electromagnetic components using optical fiber based methods",
-   "authors": [
-    "Paul Richard Ohodnicki",
-    "Michael Edward McHenry",
-    "Alex Leary",
-    "Richard Beddingfield",
-    "Michael Paul Buric"
-   ],
-   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
-   "year": 2023,
-   "type": "article",
-   "doi": "",
-   "url": "https://www.osti.gov/servlets/purl/1840277",
-   "oa": true,
-   "oa_url": "https://www.osti.gov/servlets/purl/1840277",
-   "cited_by": 0,
-   "topics": []
-  },
-  {
    "id": "W4388405904",
    "title": "Fiber Optic Sensor Enabled Acoustic NDE for Nuclear Waste Storage",
    "authors": [
@@ -2854,31 +2876,6 @@
    ]
   },
   {
-   "id": "W4390085081",
-   "title": "Binder Jet 3d Printing of Mn-Zn Ferrite Soft Magnet Toroidal Cores",
-   "authors": [
-    "Chuyuan Zheng",
-    "Bishal Bhandari",
-    "Suraj Venkateshwaran Mullurkara",
-    "Dipika Mandal",
-    "Chris Bracken",
-    "Alex Pierce",
-    "Paul Richard Ohodnicki"
-   ],
-   "venue": "SSRN Electronic Journal",
-   "year": 2023,
-   "type": "preprint",
-   "doi": "https://doi.org/10.2139/ssrn.4672911",
-   "url": "https://doi.org/10.2139/ssrn.4672911",
-   "oa": true,
-   "oa_url": "https://doi.org/10.2139/ssrn.4672911",
-   "cited_by": 0,
-   "topics": [
-    "ferrites-nanocomposites",
-    "processing"
-   ]
-  },
-  {
    "id": "W4210577728",
    "title": "Quantum Computing and Simulations for Energy Applications: Review and Perspective",
    "authors": [
@@ -2886,7 +2883,7 @@
     "Madhava Syamlal",
     "Scott E. Crawford",
     "Yueh‐Lin Lee",
-    "Roman Shugayev",
+    "Roman A. Shugayev",
     "Ping Lu",
     "Paul Richard Ohodnicki",
     "Darren Mollot",
@@ -2898,8 +2895,8 @@
    "doi": "https://doi.org/10.1021/acsengineeringau.1c00033",
    "url": "https://doi.org/10.1021/acsengineeringau.1c00033",
    "oa": true,
-   "oa_url": "https://doi.org/10.1021/acsengineeringau.1c00033",
-   "cited_by": 194,
+   "oa_url": "https://pubs.acs.org/doi/pdf/10.1021/acsengineeringau.1c00033",
+   "cited_by": 204,
    "topics": []
   },
   {
@@ -2941,7 +2938,7 @@
    "url": "https://doi.org/10.1016/j.jallcom.2022.165155",
    "oa": true,
    "oa_url": "https://www.sciencedirect.com/science/article/pii/S0925838822015468/pdf",
-   "cited_by": 28,
+   "cited_by": 29,
    "topics": [
     "ferrites-nanocomposites",
     "amorphous-nanocrystalline"
@@ -2953,7 +2950,7 @@
    "authors": [
     "Ahmed Talaat",
     "James C. Egbu",
-    "Charudatta Phatak",
+    "Charudatta M. Phatak",
     "Kevin Byerly",
     "Michael Edward McHenry",
     "Paul Richard Ohodnicki"
@@ -2965,10 +2962,33 @@
    "url": "https://doi.org/10.1016/j.materresbull.2022.111839",
    "oa": true,
    "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S002554082200112X",
-   "cited_by": 17,
+   "cited_by": 16,
    "topics": [
     "amorphous-nanocrystalline",
     "processing"
+   ]
+  },
+  {
+   "id": "W4281725515",
+   "title": "Robotic fiber optic internal deployment tool for pipeline integrity monitoring",
+   "authors": [
+    "Nageswara R. Lalam",
+    "Ibrahiim Syed",
+    "Dolendra Karki",
+    "Kent Weisenberg",
+    "Ruishu Feng Wright",
+    "Paul Richard Ohodnicki"
+   ],
+   "venue": "",
+   "year": 2022,
+   "type": "conference-paper",
+   "doi": "https://doi.org/10.1117/12.2619045",
+   "url": "https://doi.org/10.1117/12.2619045",
+   "oa": false,
+   "oa_url": "",
+   "cited_by": 12,
+   "topics": [
+    "infrastructure-monitoring"
    ]
   },
   {
@@ -2993,29 +3013,6 @@
    ]
   },
   {
-   "id": "W4281725515",
-   "title": "Robotic fiber optic internal deployment tool for pipeline integrity monitoring",
-   "authors": [
-    "Nageswara R. Lalam",
-    "Ibrahiim Syed",
-    "Dolendra Karki",
-    "Kent Weisenberg",
-    "Ruishu Feng Wright",
-    "Paul Richard Ohodnicki"
-   ],
-   "venue": "",
-   "year": 2022,
-   "type": "conference-paper",
-   "doi": "https://doi.org/10.1117/12.2619045",
-   "url": "https://doi.org/10.1117/12.2619045",
-   "oa": false,
-   "oa_url": "",
-   "cited_by": 11,
-   "topics": [
-    "infrastructure-monitoring"
-   ]
-  },
-  {
    "id": "W4220815123",
    "title": "Laser patterning assisted devitrification and domain engineering of amorphous and nanocrystalline alloys",
    "authors": [
@@ -3032,7 +3029,7 @@
    "doi": "https://doi.org/10.1063/9.0000314",
    "url": "https://doi.org/10.1063/9.0000314",
    "oa": true,
-   "oa_url": "https://doi.org/10.1063/9.0000314",
+   "oa_url": "https://pubs.aip.org/aip/adv/article-pdf/doi/10.1063/9.0000314/16472082/035313_1_online.pdf",
    "cited_by": 11,
    "topics": [
     "amorphous-nanocrystalline"
@@ -3064,6 +3061,31 @@
    ]
   },
   {
+   "id": "W4280526076",
+   "title": "Radio‐Frequency Rapid Thermal Processing Enabling Spatial Phase Transformation and Nanocrystallization of Soft Magnetic Amorphous Alloys",
+   "authors": [
+    "Ahmed Talaat",
+    "David W. Greve",
+    "Shibo Tan",
+    "Tyler W. Paplham",
+    "Kevin Byerly",
+    "Michael Edward McHenry",
+    "Paul Richard Ohodnicki"
+   ],
+   "venue": "Advanced Engineering Materials",
+   "year": 2022,
+   "type": "article",
+   "doi": "https://doi.org/10.1002/adem.202200208",
+   "url": "https://doi.org/10.1002/adem.202200208",
+   "oa": true,
+   "oa_url": "https://www.osti.gov/servlets/purl/2418051",
+   "cited_by": 10,
+   "topics": [
+    "amorphous-nanocrystalline",
+    "processing"
+   ]
+  },
+  {
    "id": "W4312805244",
    "title": "Fusion of Distributed Fiber Optic Sensing, Acoustic NDE, and Artificial Intelligence for Infrastructure Monitoring",
    "authors": [
@@ -3087,31 +3109,6 @@
     "infrastructure-monitoring",
     "acoustic-sensing",
     "photonics-computation"
-   ]
-  },
-  {
-   "id": "W4280526076",
-   "title": "Radio‐Frequency Rapid Thermal Processing Enabling Spatial Phase Transformation and Nanocrystallization of Soft Magnetic Amorphous Alloys",
-   "authors": [
-    "Ahmed Talaat",
-    "David W. Greve",
-    "Shibo Tan",
-    "Tyler W. Paplham",
-    "Kevin Byerly",
-    "Michael Edward McHenry",
-    "Paul Richard Ohodnicki"
-   ],
-   "venue": "Advanced Engineering Materials",
-   "year": 2022,
-   "type": "article",
-   "doi": "https://doi.org/10.1002/adem.202200208",
-   "url": "https://doi.org/10.1002/adem.202200208",
-   "oa": true,
-   "oa_url": "https://www.osti.gov/servlets/purl/2418051",
-   "cited_by": 8,
-   "topics": [
-    "amorphous-nanocrystalline",
-    "processing"
    ]
   },
   {
@@ -3163,6 +3160,27 @@
    ]
   },
   {
+   "id": "W4313429854",
+   "title": "Spatially tuned microstructure and properties in soft magnetic nanocrystalline alloy via transverse-oriented induction heating",
+   "authors": [
+    "Tyler W. Paplham",
+    "Yuankang Wang",
+    "David W. Greve",
+    "Paul Richard Ohodnicki"
+   ],
+   "venue": "Journal of materials research/Pratt's guide to venture capital sources",
+   "year": 2022,
+   "type": "article",
+   "doi": "https://doi.org/10.1557/s43578-022-00862-1",
+   "url": "https://doi.org/10.1557/s43578-022-00862-1",
+   "oa": false,
+   "oa_url": "",
+   "cited_by": 5,
+   "topics": [
+    "amorphous-nanocrystalline"
+   ]
+  },
+  {
    "id": "W4220759764",
    "title": "Magnetic characterization of self-assembled nanostructures in cobalt ferrites using first-order reversal curve (FORC) analysis",
    "authors": [
@@ -3179,31 +3197,10 @@
    "doi": "https://doi.org/10.1063/9.0000329",
    "url": "https://doi.org/10.1063/9.0000329",
    "oa": true,
-   "oa_url": "https://doi.org/10.1063/9.0000329",
+   "oa_url": "https://pubs.aip.org/aip/adv/article-pdf/doi/10.1063/9.0000329/16461009/035031_1_online.pdf",
    "cited_by": 5,
    "topics": [
     "ferrites-nanocomposites"
-   ]
-  },
-  {
-   "id": "W4313429854",
-   "title": "Spatially tuned microstructure and properties in soft magnetic nanocrystalline alloy via transverse-oriented induction heating",
-   "authors": [
-    "Tyler W. Paplham",
-    "Yuankang Wang",
-    "David W. Greve",
-    "Paul Richard Ohodnicki"
-   ],
-   "venue": "Journal of materials research/Pratt's guide to venture capital sources",
-   "year": 2022,
-   "type": "article",
-   "doi": "https://doi.org/10.1557/s43578-022-00862-1",
-   "url": "https://doi.org/10.1557/s43578-022-00862-1",
-   "oa": false,
-   "oa_url": "",
-   "cited_by": 4,
-   "topics": [
-    "amorphous-nanocrystalline"
    ]
   },
   {
@@ -3297,6 +3294,46 @@
    ]
   },
   {
+   "id": "W4361194773",
+   "title": "Low-cost fiber optic sensor array for simultaneous detection of multiple parameters",
+   "authors": [
+    "Chenhu Sun",
+    "Ping Lu",
+    "Ruishu Wright",
+    "Paul Richard Ohodnicki"
+   ],
+   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+   "year": 2022,
+   "type": "other",
+   "doi": "",
+   "url": "https://www.osti.gov/servlets/purl/1892687",
+   "oa": true,
+   "oa_url": "https://www.osti.gov/biblio/1892687",
+   "cited_by": 1,
+   "topics": []
+  },
+  {
+   "id": "W4389529209",
+   "title": "Gas sensor and method of optimizing an array of gas sensors",
+   "authors": [
+    "Christopher E. Wilmer",
+    "Jenna A. Gustafson",
+    "Paul Richard Ohodnicki",
+    "Jagannath Devkota"
+   ],
+   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+   "year": 2022,
+   "type": "other",
+   "doi": "",
+   "url": "https://www.osti.gov/biblio/1986857",
+   "oa": true,
+   "oa_url": "https://www.osti.gov/biblio/1986857",
+   "cited_by": 0,
+   "topics": [
+    "chemical-sensing"
+   ]
+  },
+  {
    "id": "W4399595193",
    "title": "“Innervated” Pipelines: A New Technology Platform for In-Situ Repair and Embedded Intelligence",
    "authors": [
@@ -3313,6 +3350,27 @@
    "topics": [
     "infrastructure-monitoring"
    ]
+  },
+  {
+   "id": "W4322614669",
+   "title": "System and method for monitoring a reactor system using optical fiber based sensors",
+   "authors": [
+    "Peng K. Chen",
+    "Jacob Lorenzi Poole",
+    "Paul Richard Ohodnicki",
+    "Thomas D. Brown",
+    "Kirk R. Gerdes",
+    "Michael Buric"
+   ],
+   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+   "year": 2022,
+   "type": "other",
+   "doi": "",
+   "url": "https://www.osti.gov/biblio/1924877",
+   "oa": true,
+   "oa_url": "https://www.osti.gov/servlets/purl/1924877",
+   "cited_by": 0,
+   "topics": []
   },
   {
    "id": "W4281758720",
@@ -3348,7 +3406,7 @@
     "Kevin P. Chen",
     "Ping Lu",
     "Yuhua Duan",
-    "Benjamin Chorpening",
+    "Benjamin T. Chorpening",
     "Michael Buric"
    ],
    "venue": "Advanced Intelligent Systems",
@@ -3358,7 +3416,7 @@
    "url": "https://doi.org/10.1002/aisy.202100067",
    "oa": true,
    "oa_url": "https://doi.org/10.1002/aisy.202100067",
-   "cited_by": 296,
+   "cited_by": 305,
    "topics": [
     "photonics-computation"
    ]
@@ -3368,12 +3426,12 @@
    "title": "Quantum Sensing for Energy Applications: Review and Perspective",
    "authors": [
     "Scott E. Crawford",
-    "Roman Shugayev",
+    "Roman A. Shugayev",
     "Hari P. Paudel",
     "Ping Lu",
     "Madhava Syamlal",
     "Paul Richard Ohodnicki",
-    "Benjamin Chorpening",
+    "Benjamin T. Chorpening",
     "Randall W. Gentry",
     "Yuhua Duan"
    ],
@@ -3384,7 +3442,7 @@
    "url": "https://doi.org/10.1002/qute.202100049",
    "oa": true,
    "oa_url": "https://doi.org/10.1002/qute.202100049",
-   "cited_by": 195,
+   "cited_by": 204,
    "topics": [
     "quantum-sensing"
    ]
@@ -3398,7 +3456,7 @@
     "Kevin Byerly",
     "A. Wang",
     "Y. Wang",
-    "J.K. Lee",
+    "Jung‐Kun Lee",
     "Paul Richard Ohodnicki"
    ],
    "venue": "Journal of Alloys and Compounds",
@@ -3408,7 +3466,7 @@
    "url": "https://doi.org/10.1016/j.jallcom.2021.159500",
    "oa": false,
    "oa_url": "",
-   "cited_by": 158,
+   "cited_by": 162,
    "topics": [
     "ferrites-nanocomposites"
    ]
@@ -3430,7 +3488,7 @@
    "url": "https://doi.org/10.3390/s21041397",
    "oa": true,
    "oa_url": "https://www.mdpi.com/1424-8220/21/4/1397/pdf?version=1614936323",
-   "cited_by": 128,
+   "cited_by": 134,
    "topics": [
     "energy-asset-monitoring"
    ]
@@ -3445,7 +3503,7 @@
     "Patricia C. Cvetic",
     "Paul Richard Ohodnicki"
    ],
-   "venue": "Sensors and Actuators B Chemical",
+   "venue": "Sensors and Actuators B: Chemical",
    "year": 2021,
    "type": "article",
    "doi": "https://doi.org/10.1016/j.snb.2021.129853",
@@ -3467,14 +3525,14 @@
     "Paul Richard Ohodnicki",
     "John P. Baltrus"
    ],
-   "venue": "Sensors and Actuators B Chemical",
+   "venue": "Sensors and Actuators B: Chemical",
    "year": 2021,
    "type": "article",
    "doi": "https://doi.org/10.1016/j.snb.2021.131229",
    "url": "https://doi.org/10.1016/j.snb.2021.131229",
    "oa": true,
    "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S0925400521017974",
-   "cited_by": 59,
+   "cited_by": 60,
    "topics": [
     "chemical-sensing",
     "temperature-sensing",
@@ -3517,7 +3575,7 @@
    "url": "https://doi.org/10.1002/admt.202100125",
    "oa": false,
    "oa_url": "",
-   "cited_by": 52,
+   "cited_by": 54,
    "topics": [
     "single-crystal-fibers"
    ]
@@ -3534,7 +3592,7 @@
     "Shiwoo Lee",
     "Paul Richard Ohodnicki",
     "Harry Abernathy",
-    "Kevin Peng Chen"
+    "Kevin P. Chen"
    ],
    "venue": "Applied Energy",
    "year": 2021,
@@ -3543,7 +3601,7 @@
    "url": "https://doi.org/10.1016/j.apenergy.2021.116633",
    "oa": true,
    "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S0306261921001689",
-   "cited_by": 29,
+   "cited_by": 31,
    "topics": []
   },
   {
@@ -3562,7 +3620,7 @@
    "url": "https://doi.org/10.1021/acsami.0c20990",
    "oa": false,
    "oa_url": "",
-   "cited_by": 27,
+   "cited_by": 26,
    "topics": []
   },
   {
@@ -3590,6 +3648,30 @@
    "cited_by": 20,
    "topics": [
     "processing"
+   ]
+  },
+  {
+   "id": "W4200021400",
+   "title": "Fabrication and evaluation of sol-gel derived magnesium aluminate spinel-clad sapphire fiber",
+   "authors": [
+    "Subhabrata Bera",
+    "Bo Liu",
+    "Yoosuf N. Picard",
+    "Bret H Howard",
+    "Michael Buric",
+    "Paul Richard Ohodnicki"
+   ],
+   "venue": "Optical Fiber Technology",
+   "year": 2021,
+   "type": "article",
+   "doi": "https://doi.org/10.1016/j.yofte.2021.102801",
+   "url": "https://doi.org/10.1016/j.yofte.2021.102801",
+   "oa": true,
+   "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S1068520021003515?via%3Dihub",
+   "cited_by": 10,
+   "topics": [
+    "ferrites-nanocomposites",
+    "single-crystal-fibers"
    ]
   },
   {
@@ -3643,30 +3725,6 @@
    ]
   },
   {
-   "id": "W4200021400",
-   "title": "Fabrication and evaluation of sol-gel derived magnesium aluminate spinel-clad sapphire fiber",
-   "authors": [
-    "Subhabrata Bera",
-    "Bo Liu",
-    "Yoosuf N. Picard",
-    "Bret H Howard",
-    "Michael Buric",
-    "Paul Richard Ohodnicki"
-   ],
-   "venue": "Optical Fiber Technology",
-   "year": 2021,
-   "type": "article",
-   "doi": "https://doi.org/10.1016/j.yofte.2021.102801",
-   "url": "https://doi.org/10.1016/j.yofte.2021.102801",
-   "oa": true,
-   "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S1068520021003515?via%3Dihub",
-   "cited_by": 9,
-   "topics": [
-    "ferrites-nanocomposites",
-    "single-crystal-fibers"
-   ]
-  },
-  {
    "id": "W3215905237",
    "title": "Permeability Engineered Soft Magnetics for Power Dense Energy Conversion",
    "authors": [
@@ -3674,7 +3732,7 @@
     "Satoru Simizu",
     "Michael Edward McHenry",
     "Paul Richard Ohodnicki",
-    "Richard Beddingfield",
+    "Richard Byron Beddingfield",
     "Subhashish Bhattacharya",
     "Geraldo Nojima"
    ],
@@ -3784,7 +3842,7 @@
    "id": "W3128461384",
    "title": "Universal Approach to Rapid Amplified Plasmonic Sensing Using Helix Defect Phase Transition Polymers",
    "authors": [
-    "Roman Shugayev",
+    "Roman A. Shugayev",
     "Jagannath Devkota",
     "Ki‐Joong Kim",
     "Patricia C. Cvetic",
@@ -3830,7 +3888,7 @@
     "Youngseok Jee",
     "Paul Richard Ohodnicki",
     "Michael Buric",
-    "Benjamin Chorpening"
+    "Benjamin T. Chorpening"
    ],
    "venue": "Oxide-based Materials and Devices",
    "year": 2021,
@@ -3873,27 +3931,23 @@
    ]
   },
   {
-   "id": "W4288109981",
-   "title": "NETL’s Activities on Permeability Engineered Magnetic Cores, Applications Relevant Core Characterizations and Data Sheet Development & Magnetic Component Optimization",
+   "id": "W4296596278",
+   "title": "Microwave diagnostics and passive sensors for pipeline, well-bore, and boiler-tube monitoring",
    "authors": [
-    "Seung‐Ryul Moon",
-    "Kevin Byerly",
     "Paul Richard Ohodnicki",
-    "Alex Leary",
-    "Vladamir Keylin",
-    "Richard Beddingfield",
-    "Subhashish Bhattacharya"
+    "Jagannath Devkota",
+    "David W. Greve"
    ],
    "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
    "year": 2021,
-   "type": "article",
+   "type": "other",
    "doi": "",
-   "url": "https://www.osti.gov/biblio/1784009",
+   "url": "https://www.osti.gov/biblio/1840422",
    "oa": true,
-   "oa_url": "https://www.osti.gov/servlets/purl/1784009",
-   "cited_by": 1,
+   "oa_url": "https://www.osti.gov/biblio/1840422",
+   "cited_by": 2,
    "topics": [
-    "magnetic-characterization"
+    "infrastructure-monitoring"
    ]
   },
   {
@@ -4053,7 +4107,7 @@
    "id": "W4214537404",
    "title": "Medium frequency and medium voltage transformer technology for DC-DC converter applications",
    "authors": [
-    "Richard Beddingfield",
+    "Richard Byron Beddingfield",
     "Paul Richard Ohodnicki"
    ],
    "venue": "Institution of Engineering and Technology eBooks",
@@ -4069,60 +4123,23 @@
    ]
   },
   {
-   "id": "W4288106854",
-   "title": "Advanced In-Line Nanocrystallization of Amorphous Metal Ribbon (AMR) Alloys Through Mechanical and Electromagnetic Fields",
+   "id": "W4292442253",
+   "title": "Luminescence based fiber optic probe for the detection of rare earth elements",
    "authors": [
-    "Kevin Byerly",
+    "John Cory Ahern",
     "Paul Richard Ohodnicki",
-    "Seung Ryul Moon",
-    "Michael McHenry",
-    "Satoru Simizu",
-    "Alex Leary",
-    "Vladamir Keylin",
-    "Richard Beddingfield",
-    "Subhashish Bhattacharya"
+    "John P. Baltrus",
+    "Jacob Lorenzi Poole"
    ],
    "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
    "year": 2021,
-   "type": "article",
+   "type": "other",
    "doi": "",
-   "url": "https://www.osti.gov/biblio/1778134",
+   "url": "https://www.osti.gov/servlets/purl/1860056",
    "oa": true,
-   "oa_url": "https://www.osti.gov/servlets/purl/1778134",
+   "oa_url": "https://www.osti.gov/biblio/1860056",
    "cited_by": 0,
-   "topics": [
-    "amorphous-nanocrystalline"
-   ]
-  },
-  {
-   "id": "W4288420253",
-   "title": "Strain Annealed Metal Amorphous Nanocomposite Soft Magnetic materials: Manufacturing, Applications, Optimization, and Data Sheets",
-   "authors": [
-    "Seung‐Ryul Moon",
-    "Kevin Byerly",
-    "Paul Richard Ohodnicki",
-    "Michael McHenry",
-    "Satoru Simizu",
-    "Alex Leary",
-    "Vladamir Keylin",
-    "Ronald D. Noebe",
-    "Randy R. Bowman",
-    "Richard Beddingfield",
-    "Subhashish Bhattacharya"
-   ],
-   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
-   "year": 2021,
-   "type": "article",
-   "doi": "",
-   "url": "https://www.osti.gov/biblio/1781284",
-   "oa": true,
-   "oa_url": "https://www.osti.gov/biblio/1781284",
-   "cited_by": 0,
-   "topics": [
-    "ferrites-nanocomposites",
-    "amorphous-nanocrystalline",
-    "processing"
-   ]
+   "topics": []
   },
   {
    "id": "W3213616367",
@@ -4149,158 +4166,24 @@
    ]
   },
   {
-   "id": "W4288408953",
-   "title": "Temperature Effect on Electronic Structure of High-Temperature Sensing Materials",
-   "authors": [
-    "Yuning Wu",
-    "Jeffrey Wuenschell",
-    "Wissam  Abdo Saidi",
-    "Paul Richard Ohodnicki",
-    "Benjamin Chorpening",
-    "Yuhua Duan"
-   ],
-   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
-   "year": 2021,
-   "type": "article",
-   "doi": "",
-   "url": "https://www.osti.gov/biblio/1595611",
-   "oa": true,
-   "oa_url": "https://www.osti.gov/servlets/purl/1595611",
-   "cited_by": 0,
-   "topics": [
-    "temperature-sensing"
-   ]
-  },
-  {
-   "id": "W4289117719",
-   "title": "Distributed Fiber Optic pH Sensor for the Application in the Wellbores",
-   "authors": [
-    "Fei Lu",
-    "Ruishu Feng Wright",
-    "Ping Lu",
-    "Paul Richard Ohodnicki"
-   ],
-   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
-   "year": 2021,
-   "type": "article",
-   "doi": "",
-   "url": "https://www.osti.gov/biblio/1595380",
-   "oa": true,
-   "oa_url": "https://www.osti.gov/servlets/purl/1595380",
-   "cited_by": 0,
-   "topics": [
-    "chemical-sensing"
-   ]
-  },
-  {
-   "id": "W4293378143",
-   "title": "Classifying Heterogeneity in Porous, Composite Electrode Microstructures",
+   "id": "W4311647651",
+   "title": "Distributed sensing of electromagnetic components using optical fiber based methods",
    "authors": [
     "Paul Richard Ohodnicki",
-    "Harry Abernathy",
-    "Gregory Hackett",
-    "Yu‐Ting Hsu",
-    "Paul A. Salvador",
-    "Rubayyat Mahbub",
-    "William K. Epting"
+    "Michael Edward McHenry",
+    "Alex Leary",
+    "Richard Byron Beddingfield",
+    "Michael Paul Buric"
    ],
    "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
    "year": 2021,
-   "type": "article",
+   "type": "other",
    "doi": "",
-   "url": "https://www.osti.gov/biblio/1562259",
+   "url": "https://www.osti.gov/servlets/purl/1840277",
    "oa": true,
-   "oa_url": "https://www.osti.gov/servlets/purl/1562259",
+   "oa_url": "https://www.osti.gov/biblio/1840277",
    "cited_by": 0,
    "topics": []
-  },
-  {
-   "id": "W4297687257",
-   "title": "Classifying Sources of Heterogeneity in Porous, Composite Solid Oxide Fuel Cell Electrodes",
-   "authors": [
-    "Harry Abernathy",
-    "Gregory Hackett",
-    "Yu‐Ting Hsu",
-    "Paul A. Salvador",
-    "Rubayyat Mahbub",
-    "Paul Richard Ohodnicki"
-   ],
-   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
-   "year": 2021,
-   "type": "article",
-   "doi": "",
-   "url": "https://www.osti.gov/biblio/1562257",
-   "oa": true,
-   "oa_url": "https://www.osti.gov/servlets/purl/1562257",
-   "cited_by": 0,
-   "topics": []
-  },
-  {
-   "id": "W4287901241",
-   "title": "Gold-nanoparticle Incorporated Acceptor- and Donor-doped Strontium Titanate for Optical-fiber Based High Temperature Gas Sensing",
-   "authors": [
-    "Jeffrey Wuenschell",
-    "Youngseok Jee",
-    "Paul Richard Ohodnicki"
-   ],
-   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
-   "year": 2021,
-   "type": "article",
-   "doi": "",
-   "url": "https://www.osti.gov/biblio/1785647",
-   "oa": true,
-   "oa_url": "https://www.osti.gov/biblio/1785647",
-   "cited_by": 0,
-   "topics": [
-    "optical-thin-films",
-    "chemical-sensing",
-    "temperature-sensing"
-   ]
-  },
-  {
-   "id": "W4288090569",
-   "title": "Growth of Single Crystal Fiber",
-   "authors": [
-    "Subhabrata Bera",
-    "Bo Liu",
-    "Michael Buric",
-    "Keith J. Collins",
-    "Paul Richard Ohodnicki"
-   ],
-   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
-   "year": 2021,
-   "type": "article",
-   "doi": "",
-   "url": "https://www.osti.gov/biblio/1785491",
-   "oa": true,
-   "oa_url": "https://www.osti.gov/servlets/purl/1785491",
-   "cited_by": 0,
-   "topics": [
-    "single-crystal-fibers"
-   ]
-  },
-  {
-   "id": "W4288349953",
-   "title": "Optical Fiber-based Corrosion Sensor with Fe/SiO2 Composite Coating",
-   "authors": [
-    "Ruishu Feng Wright",
-    "James C. Egbu",
-    "Ping Lu",
-    "Margaret E. Ziomek-Moroz",
-    "Paul Richard Ohodnicki"
-   ],
-   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
-   "year": 2021,
-   "type": "article",
-   "doi": "",
-   "url": "https://www.osti.gov/biblio/1784629",
-   "oa": true,
-   "oa_url": "https://www.osti.gov/servlets/purl/1784629",
-   "cited_by": 0,
-   "topics": [
-    "optical-thin-films",
-    "infrastructure-monitoring"
-   ]
   },
   {
    "id": "W3183820388",
@@ -4324,100 +4207,6 @@
    ]
   },
   {
-   "id": "W4288108720",
-   "title": "Physisorbent Coated Sensors for Remote Leak Detection of CH4",
-   "authors": [
-    "Jeffrey T. Culp",
-    "Ki‐Joong Kim",
-    "Tao Hong",
-    "Jagannath Devkota",
-    "Paul Richard Ohodnicki"
-   ],
-   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
-   "year": 2021,
-   "type": "article",
-   "doi": "",
-   "url": "https://www.osti.gov/biblio/1784007",
-   "oa": true,
-   "oa_url": "https://www.osti.gov/biblio/1784007",
-   "cited_by": 0,
-   "topics": [
-    "chemical-sensing"
-   ]
-  },
-  {
-   "id": "W4288413434",
-   "title": "Probing the In Situ Electrochemical Reduction of Hierarchical Oxide-Derived Inverse Opals during the Conversion of CO2 into Fuels",
-   "authors": [
-    "Thuy‐Duong Nguyen‐Phan",
-    "Yunyun Zhou",
-    "Congjun Wang",
-    "Christopher Marin",
-    "Eli Stavitski",
-    "Eric J. Popczun",
-    "Yang Yu",
-    "Wenqian Xu",
-    "Bret H Howard",
-    "Mengling Y. Stuckman",
-    "Iradwikanari Waluyo",
-    "Paul Richard Ohodnicki",
-    "Douglas R. Kauffman"
-   ],
-   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
-   "year": 2021,
-   "type": "article",
-   "doi": "",
-   "url": "https://www.osti.gov/biblio/1781286",
-   "oa": true,
-   "oa_url": "https://www.osti.gov/servlets/purl/1781286",
-   "cited_by": 0,
-   "topics": []
-  },
-  {
-   "id": "W4288329128",
-   "title": "Growth of Rare-Earth Doped Yttrium Aluminum Garnet Single Crystal Fibers",
-   "authors": [
-    "Subhabrata Bera",
-    "Paul Richard Ohodnicki",
-    "Keith J. Collins",
-    "Matthew Fortner"
-   ],
-   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
-   "year": 2021,
-   "type": "article",
-   "doi": "",
-   "url": "https://www.osti.gov/biblio/1778866",
-   "oa": true,
-   "oa_url": "https://www.osti.gov/servlets/purl/1778866",
-   "cited_by": 0,
-   "topics": [
-    "single-crystal-fibers"
-   ]
-  },
-  {
-   "id": "W4288358252",
-   "title": "Development of a Wireless Surface Acoustic Wave Methane Sensor Using an MOF as a Sensing Layer for Natural Gas Pipelines",
-   "authors": [
-    "Jagannath Devkota",
-    "Tao Hong",
-    "Jeffrey T. Culp",
-    "Paul Richard Ohodnicki"
-   ],
-   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
-   "year": 2021,
-   "type": "article",
-   "doi": "",
-   "url": "https://www.osti.gov/biblio/1778642",
-   "oa": true,
-   "oa_url": "https://www.osti.gov/biblio/1778642",
-   "cited_by": 0,
-   "topics": [
-    "infrastructure-monitoring",
-    "chemical-sensing",
-    "acoustic-sensing"
-   ]
-  },
-  {
    "id": "W4287206784",
    "title": "Multi-Parameter Optical Fiber Sensor for Simultaneous Corrosion and Humidity Monitoring",
    "authors": [
@@ -4431,7 +4220,7 @@
    ],
    "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
    "year": 2021,
-   "type": "article",
+   "type": "conference-paper",
    "doi": "",
    "url": "https://www.osti.gov/biblio/1844508",
    "oa": true,
@@ -4524,7 +4313,7 @@
    "url": "https://doi.org/10.1039/d0tc01939a",
    "oa": false,
    "oa_url": "",
-   "cited_by": 162,
+   "cited_by": 164,
    "topics": [
     "chemical-sensing"
    ]
@@ -4546,8 +4335,8 @@
    "doi": "https://doi.org/10.1016/j.trac.2020.115820",
    "url": "https://doi.org/10.1016/j.trac.2020.115820",
    "oa": true,
-   "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S0165993619306491",
-   "cited_by": 97,
+   "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S0165993619306491?via%3Dihub",
+   "cited_by": 93,
    "topics": [
     "chemical-sensing"
    ]
@@ -4566,14 +4355,14 @@
     "Eric J. Beckman",
     "Kevin P. Chen"
    ],
-   "venue": "Sensors and Actuators B Chemical",
+   "venue": "Sensors and Actuators B: Chemical",
    "year": 2020,
    "type": "article",
    "doi": "https://doi.org/10.1016/j.snb.2020.128627",
    "url": "https://doi.org/10.1016/j.snb.2020.128627",
    "oa": true,
    "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S0925400520309734",
-   "cited_by": 87,
+   "cited_by": 88,
    "topics": [
     "optical-thin-films",
     "chemical-sensing"
@@ -4597,7 +4386,7 @@
    "url": "https://doi.org/10.1109/jsen.2020.3024943",
    "oa": false,
    "oa_url": "",
-   "cited_by": 81,
+   "cited_by": 85,
    "topics": [
     "power-components",
     "temperature-sensing"
@@ -4615,7 +4404,7 @@
     "Hui Lan",
     "Michael Buric",
     "Paul Richard Ohodnicki",
-    "Benjamin Chorpening",
+    "Benjamin T. Chorpening",
     "Albert C. To",
     "Kevin P. Chen"
    ],
@@ -4626,7 +4415,7 @@
    "url": "https://doi.org/10.1109/jlt.2020.3010722",
    "oa": true,
    "oa_url": "https://www.osti.gov/servlets/purl/1969527",
-   "cited_by": 61,
+   "cited_by": 62,
    "topics": [
     "processing",
     "photonics-computation"
@@ -4649,7 +4438,7 @@
    "url": "https://doi.org/10.1109/jsen.2020.2990997",
    "oa": true,
    "oa_url": "https://arxiv.org/pdf/2002.00705",
-   "cited_by": 56,
+   "cited_by": 59,
    "topics": [
     "chemical-sensing",
     "acoustic-sensing"
@@ -4671,7 +4460,29 @@
    "url": "https://doi.org/10.1109/jlt.2020.3007703",
    "oa": false,
    "oa_url": "",
-   "cited_by": 52,
+   "cited_by": 54,
+   "topics": []
+  },
+  {
+   "id": "W3010887786",
+   "title": "Anharmonicity Explains Temperature Renormalization Effects of the Band Gap in SrTiO 3",
+   "authors": [
+    "Yu‐Ning Wu",
+    "Wissam Abdo Saidi",
+    "Jeffrey Wuenschell",
+    "Terumasa Tadano",
+    "Paul Richard Ohodnicki",
+    "Benjamin T. Chorpening",
+    "Yuhua Duan"
+   ],
+   "venue": "The Journal of Physical Chemistry Letters",
+   "year": 2020,
+   "type": "article",
+   "doi": "https://doi.org/10.1021/acs.jpclett.0c00183",
+   "url": "https://doi.org/10.1021/acs.jpclett.0c00183",
+   "oa": false,
+   "oa_url": "",
+   "cited_by": 53,
    "topics": []
   },
   {
@@ -4705,28 +4516,6 @@
    "topics": [
     "temperature-sensing"
    ]
-  },
-  {
-   "id": "W3010887786",
-   "title": "Anharmonicity Explains Temperature Renormalization Effects of the Band Gap in SrTiO 3",
-   "authors": [
-    "Yu‐Ning Wu",
-    "Wissam  Abdo Saidi",
-    "Jeffrey Wuenschell",
-    "Terumasa Tadano",
-    "Paul Richard Ohodnicki",
-    "Benjamin Chorpening",
-    "Yuhua Duan"
-   ],
-   "venue": "The Journal of Physical Chemistry Letters",
-   "year": 2020,
-   "type": "article",
-   "doi": "https://doi.org/10.1021/acs.jpclett.0c00183",
-   "url": "https://doi.org/10.1021/acs.jpclett.0c00183",
-   "oa": false,
-   "oa_url": "",
-   "cited_by": 51,
-   "topics": []
   },
   {
    "id": "W3048520587",
@@ -4764,8 +4553,8 @@
    "type": "article",
    "doi": "https://doi.org/10.1021/acsami.0c19621",
    "url": "https://doi.org/10.1021/acsami.0c19621",
-   "oa": false,
-   "oa_url": "",
+   "oa": true,
+   "oa_url": "https://www.osti.gov/servlets/purl/1842985",
    "cited_by": 36,
    "topics": [
     "optical-thin-films",
@@ -4808,17 +4597,17 @@
     "Robert Fryer",
     "Wissam A. Al-Saidi",
     "Paul Richard Ohodnicki",
-    "Benjamin Chorpening",
+    "Benjamin T. Chorpening",
     "Yuhua Duan"
    ],
-   "venue": "Journal of Physics Condensed Matter",
+   "venue": "Journal of Physics: Condensed Matter",
    "year": 2020,
    "type": "article",
    "doi": "https://doi.org/10.1088/1361-648x/ab9d4f",
    "url": "https://doi.org/10.1088/1361-648x/ab9d4f",
    "oa": true,
    "oa_url": "https://www.osti.gov/servlets/purl/1642457",
-   "cited_by": 28,
+   "cited_by": 29,
    "topics": []
   },
   {
@@ -4840,9 +4629,33 @@
    "url": "https://doi.org/10.1016/j.jcrysgro.2020.125801",
    "oa": true,
    "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S0022024820303249",
-   "cited_by": 25,
+   "cited_by": 26,
    "topics": [
     "single-crystal-fibers"
+   ]
+  },
+  {
+   "id": "W3040348093",
+   "title": "Discovering high-performance broadband and broad angle antireflection surfaces by machine learning",
+   "authors": [
+    "Sajad Haghanifar",
+    "Michael McCourt",
+    "Bolong Cheng",
+    "Jeffrey Wuenschell",
+    "Paul Richard Ohodnicki",
+    "Paul W. Leu"
+   ],
+   "venue": "Optica",
+   "year": 2020,
+   "type": "article",
+   "doi": "https://doi.org/10.1364/optica.387938",
+   "url": "https://doi.org/10.1364/optica.387938",
+   "oa": true,
+   "oa_url": "https://doi.org/10.1364/optica.387938",
+   "cited_by": 25,
+   "topics": [
+    "amorphous-nanocrystalline",
+    "photonics-computation"
    ]
   },
   {
@@ -4873,30 +4686,6 @@
    ]
   },
   {
-   "id": "W3040348093",
-   "title": "Discovering high-performance broadband and broad angle antireflection surfaces by machine learning",
-   "authors": [
-    "Sajad Haghanifar",
-    "Michael McCourt",
-    "Bolong Cheng",
-    "Jeffrey Wuenschell",
-    "Paul Richard Ohodnicki",
-    "Paul W. Leu"
-   ],
-   "venue": "Optica",
-   "year": 2020,
-   "type": "article",
-   "doi": "https://doi.org/10.1364/optica.387938",
-   "url": "https://doi.org/10.1364/optica.387938",
-   "oa": true,
-   "oa_url": "https://doi.org/10.1364/optica.387938",
-   "cited_by": 24,
-   "topics": [
-    "amorphous-nanocrystalline",
-    "photonics-computation"
-   ]
-  },
-  {
    "id": "W3037135964",
    "title": "Combined plasmonic Au-nanoparticle and conducting metal oxide high-temperature optical sensing with LSTO",
    "authors": [
@@ -4913,7 +4702,7 @@
    "url": "https://doi.org/10.1039/d0nr03306e",
    "oa": true,
    "oa_url": "https://www.osti.gov/servlets/purl/1768716",
-   "cited_by": 23,
+   "cited_by": 24,
    "topics": [
     "optical-thin-films",
     "temperature-sensing"
@@ -5001,7 +4790,7 @@
     "Suvendu Samanta",
     "Isaac Wong",
     "Subhashish Bhattacharya",
-    "Richard Beddingfield",
+    "Richard Byron Beddingfield",
     "Paul Richard Ohodnicki"
    ],
    "venue": "Conference proceedings/Conference proceedings - IEEE Applied Power Electronics Conference and Exposition",
@@ -5016,7 +4805,7 @@
   },
   {
    "id": "W3096374860",
-   "title": "Nanostructure and compositional segregation of soft magnetic FeNi-based nanocomposites with multiple nanocrystalline phases",
+   "title": "Nanostructure and compositional segregation of soft magnetic FeNi‐based nanocomposites with multiple nanocrystalline phases",
    "authors": [
     "Paul Richard Ohodnicki",
     "Elizabeth J. Kautz",
@@ -5066,7 +4855,7 @@
    "id": "W3033399571",
    "title": "Analysis and Design Considerations of a Contactless Magnetic Plug for Charging Electric Vehicles Directly From the Medium-Voltage DC Grid With Arc Flash Mitigation",
    "authors": [
-    "Richard Beddingfield",
+    "Richard Byron Beddingfield",
     "Suvendu Samanta",
     "Mark Nations",
     "Isaac Wong",
@@ -5210,7 +4999,7 @@
     "Elizabeth Mao",
     "John P. Baltrus",
     "Paul Richard Ohodnicki",
-    "Benjamin Chorpening"
+    "Benjamin T. Chorpening"
    ],
    "venue": "IEEE International Ultrasonics Symposium",
    "year": 2020,
@@ -5254,7 +5043,6 @@
    "title": "Combined PV / Battery Grid Integration with High Frequency Magnetics Enabled Power Electronics. Final Report",
    "authors": [
     "Paul Richard Ohodnicki",
-    "USDOE Office of Fossil Energy (FE)",
     "Jeremiah Miller",
     "Thomas Rueckert"
    ],
@@ -5386,7 +5174,7 @@
    "id": "W3091452886",
    "title": "In Situ characterization of the proton enhanced conductivity of 20nm TiO2 thin-films obtained on the surface of optical fiber",
    "authors": [
-    "Poole, Jacob L.",
+    "Jacob L. Poole",
     "Paul Richard Ohodnicki",
     "Yang Yu",
     "Jian Liu",
@@ -5404,13 +5192,35 @@
    "topics": []
   },
   {
+   "id": "W4287765888",
+   "title": "Method of making a distributed optical fiber sensor having enhanced Rayleigh scattering and enhanced temperature stability, and monitoring systems employing same",
+   "authors": [
+    "Peng Kevin Chen",
+    "颜爱东",
+    "Michael Buric",
+    "Paul Richard Ohodnicki",
+    "Sheng Huang"
+   ],
+   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+   "year": 2020,
+   "type": "other",
+   "doi": "",
+   "url": "https://www.osti.gov/biblio/1650969",
+   "oa": true,
+   "oa_url": "https://www.osti.gov/servlets/purl/1650969",
+   "cited_by": 0,
+   "topics": [
+    "temperature-sensing"
+   ]
+  },
+  {
    "id": "W3015781960",
    "title": "Continuously tuning the refractive indices by restructuring materials on the 20-1000 atoms scale: improving anti-reflection coating designs",
    "authors": [
-    "Poole, Jacob",
+    "Jacob Poole",
     "Aidong Yan",
     "Paul Richard Ohodnicki",
-    "Kevin Chen"
+    "Kevin P. Chen"
    ],
    "venue": "arXiv",
    "year": 2020,
@@ -5425,6 +5235,28 @@
    ]
   },
   {
+   "id": "W4287901241",
+   "title": "Gold-nanoparticle Incorporated Acceptor- and Donor-doped Strontium Titanate for Optical-fiber Based High Temperature Gas Sensing",
+   "authors": [
+    "Jeffrey Wuenschell",
+    "Youngseok Jee",
+    "Paul Richard Ohodnicki"
+   ],
+   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+   "year": 2020,
+   "type": "conference-paper",
+   "doi": "",
+   "url": "https://www.osti.gov/biblio/1785647",
+   "oa": true,
+   "oa_url": "https://www.osti.gov/biblio/1785647",
+   "cited_by": 0,
+   "topics": [
+    "optical-thin-films",
+    "chemical-sensing",
+    "temperature-sensing"
+   ]
+  },
+  {
    "id": "W3082018861",
    "title": "Femtosecond Laser Fabricated Sensor Devices on SingleCrystal Sapphire Optical Fiber",
    "authors": [
@@ -5435,7 +5267,7 @@
     "Michael Buric",
     "Paul Richard Ohodnicki",
     "Bo Liu",
-    "Benjamin Chorpening",
+    "Benjamin T. Chorpening",
     "Kevin P. Chen"
    ],
    "venue": "Conference on Lasers and Electro-Optics",
@@ -5485,7 +5317,7 @@
     "Nageswara R. Lalam",
     "Mudabbir Badar",
     "Bo Liu",
-    "Benjamin Chorpening",
+    "Benjamin T. Chorpening",
     "Michael Buric",
     "Paul Richard Ohodnicki"
    ],
@@ -5496,7 +5328,7 @@
    "url": "https://doi.org/10.1063/1.5113955",
    "oa": false,
    "oa_url": "",
-   "cited_by": 1004,
+   "cited_by": 1038,
    "topics": []
   },
   {
@@ -5517,7 +5349,7 @@
    "url": "https://doi.org/10.3390/s19183964",
    "oa": true,
    "oa_url": "https://www.mdpi.com/1424-8220/19/18/3964/pdf?version=1568621295",
-   "cited_by": 202,
+   "cited_by": 208,
    "topics": [
     "infrastructure-monitoring",
     "chemical-sensing"
@@ -5534,7 +5366,7 @@
     "Mst Nazmunnahar",
     "Satoru Simizu",
     "Alex Leary",
-    "Richard Beddingfield",
+    "Richard Byron Beddingfield",
     "Chenhu Sun",
     "Paul H. Zandhuis",
     "Michael Edward McHenry",
@@ -5547,7 +5379,7 @@
    "url": "https://doi.org/10.1109/tpwrd.2019.2912866",
    "oa": true,
    "oa_url": "https://www.osti.gov/servlets/purl/1582381",
-   "cited_by": 79,
+   "cited_by": 82,
    "topics": [
     "power-components",
     "temperature-sensing"
@@ -5561,7 +5393,7 @@
     "Zhi Zeng",
     "Xiaoli Zhang",
     "Paul Richard Ohodnicki",
-    "Benjamin Chorpening",
+    "Benjamin T. Chorpening",
     "Gregory Hackett",
     "Jonathan W. Lekse",
     "Yuhua Duan"
@@ -5573,7 +5405,7 @@
    "url": "https://doi.org/10.1039/c9cp03883c",
    "oa": false,
    "oa_url": "",
-   "cited_by": 67,
+   "cited_by": 69,
    "topics": []
   },
   {
@@ -5595,7 +5427,7 @@
    "url": "https://doi.org/10.1021/acsami.9b12052",
    "oa": false,
    "oa_url": "",
-   "cited_by": 44,
+   "cited_by": 46,
    "topics": [
     "chemical-sensing"
    ]
@@ -5618,7 +5450,7 @@
    "url": "https://doi.org/10.1039/c9mh00589g",
    "oa": false,
    "oa_url": "",
-   "cited_by": 42,
+   "cited_by": 43,
    "topics": []
   },
   {
@@ -5638,7 +5470,7 @@
    "url": "https://doi.org/10.1109/tmag.2019.2904007",
    "oa": false,
    "oa_url": "",
-   "cited_by": 37,
+   "cited_by": 38,
    "topics": [
     "ferrites-nanocomposites",
     "amorphous-nanocrystalline",
@@ -5743,7 +5575,7 @@
    "id": "W2991508075",
    "title": "Shielding of Leakage Flux Induced Losses in High Power, Medium Frequency Transformers",
    "authors": [
-    "Richard Beddingfield",
+    "Richard Byron Beddingfield",
     "Subhashish Bhattacharya",
     "Paul Richard Ohodnicki"
    ],
@@ -5754,7 +5586,7 @@
    "url": "https://doi.org/10.1109/ecce.2019.8911859",
    "oa": false,
    "oa_url": "",
-   "cited_by": 20,
+   "cited_by": 21,
    "topics": [
     "power-components"
    ]
@@ -5774,7 +5606,7 @@
    "url": "https://doi.org/10.1016/j.scriptamat.2019.05.003",
    "oa": true,
    "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S135964621930257X",
-   "cited_by": 19,
+   "cited_by": 20,
    "topics": [
     "ferrites-nanocomposites",
     "amorphous-nanocrystalline"
@@ -5796,7 +5628,7 @@
    "url": "https://doi.org/10.1016/j.jallcom.2019.152294",
    "oa": true,
    "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S0925838819335406",
-   "cited_by": 17,
+   "cited_by": 18,
    "topics": [
     "amorphous-nanocrystalline"
    ]
@@ -5876,7 +5708,7 @@
    "authors": [
     "Ting Jia",
     "Paul Richard Ohodnicki",
-    "Benjamin Chorpening",
+    "Benjamin T. Chorpening",
     "Jonathan W. Lekse",
     "Gregory Hackett",
     "Yuhua Duan"
@@ -5900,7 +5732,7 @@
     "Seung Ryul Moon",
     "Paul Richard Ohodnicki",
     "Kevin Byerly",
-    "Richard Beddingfield"
+    "Richard Byron Beddingfield"
    ],
    "venue": "IEEE Energy Conversion Congress and Exposition (ECCE)",
    "year": 2019,
@@ -5935,6 +5767,28 @@
    "topics": []
   },
   {
+   "id": "W2978684251",
+   "title": "Designing a SAW Sensor Array with MOF Sensing Layers for Carbon Dioxide and Methane",
+   "authors": [
+    "Jagannath Devkota",
+    "Paul Richard Ohodnicki",
+    "Jenna A. Gustafson",
+    "Christopher E. Wilmer",
+    "David W. Greve"
+   ],
+   "venue": "Joint Conference of the European Frequency and Time Forum and IEEE International Frequency Control Symposium (EFTF/IFCS)",
+   "year": 2019,
+   "type": "conference-paper",
+   "doi": "https://doi.org/10.1109/fcs.2019.8856088",
+   "url": "https://doi.org/10.1109/fcs.2019.8856088",
+   "oa": true,
+   "oa_url": "https://www.osti.gov/servlets/purl/1778181",
+   "cited_by": 9,
+   "topics": [
+    "chemical-sensing"
+   ]
+  },
+  {
    "id": "W2946666174",
    "title": "Self-correction of nonlinear sweep of tunable laser source in OFDR",
    "authors": [
@@ -5954,28 +5808,6 @@
    "topics": []
   },
   {
-   "id": "W2978684251",
-   "title": "Designing a SAW Sensor Array with MOF Sensing Layers for Carbon Dioxide and Methane",
-   "authors": [
-    "Jagannath Devkota",
-    "Paul Richard Ohodnicki",
-    "Jenna A. Gustafson",
-    "Christopher E. Wilmer",
-    "David W. Greve"
-   ],
-   "venue": "Joint Conference of the European Frequency and Time Forum and IEEE International Frequency Control Symposium (EFTF/IFCS)",
-   "year": 2019,
-   "type": "conference-paper",
-   "doi": "https://doi.org/10.1109/fcs.2019.8856088",
-   "url": "https://doi.org/10.1109/fcs.2019.8856088",
-   "oa": true,
-   "oa_url": "https://www.osti.gov/servlets/purl/1778181",
-   "cited_by": 8,
-   "topics": [
-    "chemical-sensing"
-   ]
-  },
-  {
    "id": "W2917546064",
    "title": "Optical properties and long-term stability of unclad single crystal sapphire fiber in harsh environments",
    "authors": [
@@ -5983,7 +5815,7 @@
     "Michael Buric",
     "Jeffrey Wuenschell",
     "Subhabrata Bera",
-    "Benjamin Chorpening",
+    "Benjamin T. Chorpening",
     "Paul Richard Ohodnicki"
    ],
    "venue": "Optical Components and Materials",
@@ -6024,28 +5856,6 @@
    ]
   },
   {
-   "id": "W2951930128",
-   "title": "Thermally induced emission from hydroxyl groups in fused silica optical fibers",
-   "authors": [
-    "Li Yu",
-    "Daniel Homa",
-    "Paul Richard Ohodnicki",
-    "Michael Buric",
-    "Benjamin Chorpening",
-    "Gary Pickrell",
-    "Anbo Wang"
-   ],
-   "venue": "Optical Fiber Technology",
-   "year": 2019,
-   "type": "article",
-   "doi": "https://doi.org/10.1016/j.yofte.2019.101951",
-   "url": "https://doi.org/10.1016/j.yofte.2019.101951",
-   "oa": true,
-   "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S1068520018306333",
-   "cited_by": 7,
-   "topics": []
-  },
-  {
    "id": "W2994948092",
    "title": "Enhanced Hydrogen Gas Detection Using SAW Sensor Through Oxygen Pre-Treatment",
    "authors": [
@@ -6061,10 +5871,32 @@
    "url": "https://doi.org/10.1109/ultsym.2019.8925669",
    "oa": true,
    "oa_url": "https://www.osti.gov/servlets/purl/1864961",
-   "cited_by": 6,
+   "cited_by": 7,
    "topics": [
     "chemical-sensing"
    ]
+  },
+  {
+   "id": "W2951930128",
+   "title": "Thermally induced emission from hydroxyl groups in fused silica optical fibers",
+   "authors": [
+    "Li Yu",
+    "Daniel S. Homa",
+    "Paul Richard Ohodnicki",
+    "Michael Buric",
+    "Benjamin T. Chorpening",
+    "Gary Pickrell",
+    "Anbo Wang"
+   ],
+   "venue": "Optical Fiber Technology",
+   "year": 2019,
+   "type": "article",
+   "doi": "https://doi.org/10.1016/j.yofte.2019.101951",
+   "url": "https://doi.org/10.1016/j.yofte.2019.101951",
+   "oa": true,
+   "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S1068520018306333",
+   "cited_by": 7,
+   "topics": []
   },
   {
    "id": "W2989892832",
@@ -6086,6 +5918,31 @@
    "cited_by": 6,
    "topics": [
     "power-components"
+   ]
+  },
+  {
+   "id": "W2918951872",
+   "title": "High-temperature oxygen sensing behavior of perovskite films on the optical fiber platform",
+   "authors": [
+    "Harry Abernathy",
+    "Shiwoo Lee",
+    "Thomas L. Kalapos",
+    "Gregory Hackett",
+    "Youngseok Jee",
+    "Jeffrey Wuenschell",
+    "Paul Richard Ohodnicki"
+   ],
+   "venue": "Oxide-based Materials and Devices",
+   "year": 2019,
+   "type": "conference-paper",
+   "doi": "https://doi.org/10.1117/12.2508648",
+   "url": "https://doi.org/10.1117/12.2508648",
+   "oa": true,
+   "oa_url": "https://www.osti.gov/servlets/purl/1774266",
+   "cited_by": 6,
+   "topics": [
+    "chemical-sensing",
+    "temperature-sensing"
    ]
   },
   {
@@ -6118,7 +5975,7 @@
     "Michael Buric",
     "Bo Liu",
     "Subhabrata Bera",
-    "Benjamin Chorpening",
+    "Benjamin T. Chorpening",
     "Paul Richard Ohodnicki"
    ],
    "venue": "Fiber Optic Sensors and Applications",
@@ -6155,35 +6012,10 @@
    ]
   },
   {
-   "id": "W2918951872",
-   "title": "High-temperature oxygen sensing behavior of perovskite films on the optical fiber platform",
-   "authors": [
-    "Harry Abernathy",
-    "Shiwoo Lee",
-    "Thomas L. Kalapos",
-    "Gregory Hackett",
-    "Youngseok Jee",
-    "Jeffrey Wuenschell",
-    "Paul Richard Ohodnicki"
-   ],
-   "venue": "Oxide-based Materials and Devices",
-   "year": 2019,
-   "type": "conference-paper",
-   "doi": "https://doi.org/10.1117/12.2508648",
-   "url": "https://doi.org/10.1117/12.2508648",
-   "oa": true,
-   "oa_url": "https://www.osti.gov/servlets/purl/1774266",
-   "cited_by": 5,
-   "topics": [
-    "chemical-sensing",
-    "temperature-sensing"
-   ]
-  },
-  {
    "id": "W2990799751",
    "title": "Accurate Characterization and Emulation of Active Bridge Magnetic Efficiencies with Novel Excitation Circuit",
    "authors": [
-    "Richard Beddingfield",
+    "Richard Byron Beddingfield",
     "Subhashish Bhattacharya",
     "Paul Richard Ohodnicki"
    ],
@@ -6200,6 +6032,33 @@
    ]
   },
   {
+   "id": "W2946539048",
+   "title": "Fabrication and evaluation of sapphire fiber cladding via magnesium aluminate spinel sol-gel based approaches",
+   "authors": [
+    "Subhabrata Bera",
+    "Bo Liu",
+    "Jeffrey Wuenschell",
+    "John P. Baltrus",
+    "Derek Lau",
+    "Bret H Howard",
+    "Michael Buric",
+    "Benjamin T. Chorpening",
+    "Paul Richard Ohodnicki"
+   ],
+   "venue": "Fiber Optic Sensors and Applications",
+   "year": 2019,
+   "type": "conference-paper",
+   "doi": "https://doi.org/10.1117/12.2518506",
+   "url": "https://doi.org/10.1117/12.2518506",
+   "oa": false,
+   "oa_url": "",
+   "cited_by": 4,
+   "topics": [
+    "ferrites-nanocomposites",
+    "single-crystal-fibers"
+   ]
+  },
+  {
    "id": "W2945461700",
    "title": "Study of molten zone profile and defect formation during laser heated pedestal growth",
    "authors": [
@@ -6207,7 +6066,7 @@
     "Yang Yu",
     "Subhabrata Bera",
     "Michael Buric",
-    "Benjamin Chorpening",
+    "Benjamin T. Chorpening",
     "Paul Richard Ohodnicki"
    ],
    "venue": "Micro- and Nanotechnology Sensors, Systems, and Applications",
@@ -6219,33 +6078,6 @@
    "oa_url": "",
    "cited_by": 4,
    "topics": [
-    "single-crystal-fibers"
-   ]
-  },
-  {
-   "id": "W2946539048",
-   "title": "Fabrication and evaluation of sapphire fiber cladding via magnesium aluminate spinel sol-gel based approaches",
-   "authors": [
-    "Subhabrata Bera",
-    "Bo Liu",
-    "Jeffrey Wuenschell",
-    "John P. Baltrus",
-    "Derek Lau",
-    "Bret H Howard",
-    "Michael Buric",
-    "Benjamin Chorpening",
-    "Paul Richard Ohodnicki"
-   ],
-   "venue": "Fiber Optic Sensors and Applications",
-   "year": 2019,
-   "type": "conference-paper",
-   "doi": "https://doi.org/10.1117/12.2518506",
-   "url": "https://doi.org/10.1117/12.2518506",
-   "oa": false,
-   "oa_url": "",
-   "cited_by": 3,
-   "topics": [
-    "ferrites-nanocomposites",
     "single-crystal-fibers"
    ]
   },
@@ -6332,10 +6164,35 @@
    "topics": []
   },
   {
+   "id": "W4287180054",
+   "title": "Tunable anisotropy of co-based nanocomposites for magnetic field sensing and inductor applications",
+   "authors": [
+    "Alex Leary",
+    "Paul Richard Ohodnicki",
+    "Michael Edward McHenry",
+    "Vladimir Keylin",
+    "Joseph F. Huth",
+    "Samuel J. Kernion"
+   ],
+   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+   "year": 2019,
+   "type": "other",
+   "doi": "",
+   "url": "https://www.osti.gov/servlets/purl/1493319",
+   "oa": true,
+   "oa_url": "https://www.osti.gov/biblio/1493319",
+   "cited_by": 2,
+   "topics": [
+    "ferrites-nanocomposites",
+    "magnetic-characterization",
+    "power-components"
+   ]
+  },
+  {
    "id": "W3122470000",
    "title": "Conformal coaxial helical antenna for distributed sensing applications at wellbores",
    "authors": [
-    "Roman Shugayev",
+    "Roman A. Shugayev",
     "Jagannath Devkota",
     "Paul Richard Ohodnicki"
    ],
@@ -6343,11 +6200,56 @@
    "year": 2019,
    "type": "article",
    "doi": "",
-   "url": "https://openalex.org/W3122470000",
-   "oa": false,
-   "oa_url": "",
+   "url": "https://www.iastatedigitalpress.com/qnde/article/id/8532/",
+   "oa": true,
+   "oa_url": "https://www.iastatedigitalpress.com/qnde/article/id/8532/download/pdf/",
    "cited_by": 1,
    "topics": []
+  },
+  {
+   "id": "W4288088029",
+   "title": "Optical sensor employing a refractive index engineered metal oxide material",
+   "authors": [
+    "Peng Chen",
+    "Jacob Lorenzi Poole",
+    "Paul Richard Ohodnicki",
+    "Michael Paul Buric"
+   ],
+   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+   "year": 2019,
+   "type": "other",
+   "doi": "",
+   "url": "https://www.osti.gov/biblio/1600217",
+   "oa": true,
+   "oa_url": "https://www.osti.gov/biblio/1600217",
+   "cited_by": 1,
+   "topics": [
+    "chemical-sensing"
+   ]
+  },
+  {
+   "id": "W4288109981",
+   "title": "NETL’s Activities on Permeability Engineered Magnetic Cores, Applications Relevant Core Characterizations and Data Sheet Development & Magnetic Component Optimization",
+   "authors": [
+    "Seung‐Ryul Moon",
+    "Kevin Byerly",
+    "Paul Richard Ohodnicki",
+    "Alex Leary",
+    "Vladamir Keylin",
+    "Richard Byron Beddingfield",
+    "Subhashish Bhattacharya"
+   ],
+   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+   "year": 2019,
+   "type": "conference-paper",
+   "doi": "",
+   "url": "https://www.osti.gov/biblio/1784009",
+   "oa": true,
+   "oa_url": "https://www.osti.gov/servlets/purl/1784009",
+   "cited_by": 1,
+   "topics": [
+    "magnetic-characterization"
+   ]
   },
   {
    "id": "W4232944314",
@@ -6393,94 +6295,140 @@
    ]
   },
   {
-   "id": "W4297577420",
-   "title": "Angular interrogation of evanescent wave adsorption spectroscopy based sensors for harsh environment sensing applications",
+   "id": "W4288090569",
+   "title": "Growth of Single Crystal Fiber",
    "authors": [
+    "Subhabrata Bera",
+    "Bo Liu",
     "Michael Buric",
-    "Paul Richard Ohodnicki",
-    "Zsolt L. Poole",
-    "Wood, Congjun",
-    "Elwood, J."
+    "Keith J. Collins",
+    "Paul Richard Ohodnicki"
    ],
    "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
    "year": 2019,
-   "type": "article",
+   "type": "conference-paper",
    "doi": "",
-   "url": "https://www.osti.gov/biblio/1239666",
+   "url": "https://www.osti.gov/biblio/1785491",
    "oa": true,
-   "oa_url": "https://www.osti.gov/biblio/1239666",
+   "oa_url": "https://www.osti.gov/servlets/purl/1785491",
    "cited_by": 0,
    "topics": [
-    "interrogators",
+    "single-crystal-fibers"
+   ]
+  },
+  {
+   "id": "W4288106854",
+   "title": "Advanced In-Line Nanocrystallization of Amorphous Metal Ribbon (AMR) Alloys Through Mechanical and Electromagnetic Fields",
+   "authors": [
+    "Kevin Byerly",
+    "Paul Richard Ohodnicki",
+    "Seung Ryul Moon",
+    "Michael McHenry",
+    "Satoru Simizu",
+    "Alex Leary",
+    "Vladamir Keylin",
+    "Richard Byron Beddingfield",
+    "Subhashish Bhattacharya"
+   ],
+   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+   "year": 2019,
+   "type": "conference-paper",
+   "doi": "",
+   "url": "https://www.osti.gov/biblio/1778134",
+   "oa": true,
+   "oa_url": "https://www.osti.gov/servlets/purl/1778134",
+   "cited_by": 0,
+   "topics": [
+    "amorphous-nanocrystalline"
+   ]
+  },
+  {
+   "id": "W4288108720",
+   "title": "Physisorbent Coated Sensors for Remote Leak Detection of CH4",
+   "authors": [
+    "Jeffrey T. Culp",
+    "Ki‐Joong Kim",
+    "Tao Hong",
+    "Jagannath Devkota",
+    "Paul Richard Ohodnicki"
+   ],
+   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+   "year": 2019,
+   "type": "conference-paper",
+   "doi": "",
+   "url": "https://www.osti.gov/biblio/1784007",
+   "oa": true,
+   "oa_url": "https://www.osti.gov/biblio/1784007",
+   "cited_by": 0,
+   "topics": [
     "chemical-sensing"
    ]
   },
   {
-   "id": "W4301521088",
-   "title": "XPS Study of the Stability of Au-Nanoparticle Incorporated Oxides for Optical Sensing of H2 at High Temperatures",
+   "id": "W4288279643",
+   "title": "Methods and use of manipulating Au25 charge state",
    "authors": [
-    "John P. Baltrus",
+    "Douglas R. Kauffman",
+    "Matranga Christopher",
+    "Dominic R. Alfonso",
     "Paul Richard Ohodnicki",
-    "Gordon R. Holcomb",
-    "Joseph H. Tylczak"
+    "Xingyi Deng",
+    "Rajan C. Siva",
+    "Chenjie Zeng",
+    "金荣超"
    ],
    "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
    "year": 2019,
-   "type": "article",
+   "type": "other",
    "doi": "",
-   "url": "https://www.osti.gov/biblio/1546954",
+   "url": "https://www.osti.gov/servlets/purl/1568628",
    "oa": true,
-   "oa_url": "https://www.osti.gov/servlets/purl/1546954",
+   "oa_url": "https://www.osti.gov/biblio/1568628",
+   "cited_by": 0,
+   "topics": []
+  },
+  {
+   "id": "W4288329128",
+   "title": "Growth of Rare-Earth Doped Yttrium Aluminum Garnet Single Crystal Fibers",
+   "authors": [
+    "Subhabrata Bera",
+    "Paul Richard Ohodnicki",
+    "Keith J. Collins",
+    "Matthew Fortner"
+   ],
+   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+   "year": 2019,
+   "type": "conference-paper",
+   "doi": "",
+   "url": "https://www.osti.gov/biblio/1778866",
+   "oa": true,
+   "oa_url": "https://www.osti.gov/servlets/purl/1778866",
+   "cited_by": 0,
+   "topics": [
+    "single-crystal-fibers"
+   ]
+  },
+  {
+   "id": "W4288349953",
+   "title": "Optical Fiber-based Corrosion Sensor with Fe/SiO2 Composite Coating",
+   "authors": [
+    "Ruishu Feng Wright",
+    "James C. Egbu",
+    "Ping Lu",
+    "Margaret E. Ziomek-Moroz",
+    "Paul Richard Ohodnicki"
+   ],
+   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+   "year": 2019,
+   "type": "conference-paper",
+   "doi": "",
+   "url": "https://www.osti.gov/biblio/1784629",
+   "oa": true,
+   "oa_url": "https://www.osti.gov/servlets/purl/1784629",
    "cited_by": 0,
    "topics": [
     "optical-thin-films",
-    "temperature-sensing"
-   ]
-  },
-  {
-   "id": "W4297754203",
-   "title": "Theoretical Studies of Temperature Dependence of Energy Gaps in Gas Sensor Materials",
-   "authors": [
-    "Yuning Wu",
-    "Yuhua Duan",
-    "Paul Richard Ohodnicki",
-    "Benjamin Chorpening",
-    "Saidi A. Wissam"
-   ],
-   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
-   "year": 2019,
-   "type": "article",
-   "doi": "",
-   "url": "https://www.osti.gov/biblio/1532351",
-   "oa": true,
-   "oa_url": "https://www.osti.gov/servlets/purl/1532351",
-   "cited_by": 0,
-   "topics": [
-    "chemical-sensing",
-    "temperature-sensing"
-   ]
-  },
-  {
-   "id": "W4214783785",
-   "title": "First-principles Study of the Temperature Dependence of Energy Gaps and Optical Properties in High-temperature Gas Sensor Materials",
-   "authors": [
-    "Yuning Wu",
-    "Paul Richard Ohodnicki",
-    "Benjamin Chorpening",
-    "Yuhua Duan",
-    "Wissam  Abdo Saidi"
-   ],
-   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
-   "year": 2019,
-   "type": "article",
-   "doi": "",
-   "url": "https://www.osti.gov/biblio/1530572",
-   "oa": true,
-   "oa_url": "https://www.osti.gov/servlets/purl/1530572",
-   "cited_by": 0,
-   "topics": [
-    "chemical-sensing",
-    "temperature-sensing"
+    "infrastructure-monitoring"
    ]
   },
   {
@@ -6506,28 +6454,27 @@
    ]
   },
   {
-   "id": "W2943838374",
-   "title": "Detection of Rare-Earth Elements Enhanced by Bio-Metal-Organic Frameworks (MOFs) Using UV LED",
+   "id": "W4288358252",
+   "title": "Development of a Wireless Surface Acoustic Wave Methane Sensor Using an MOF as a Sensing Layer for Natural Gas Pipelines",
    "authors": [
-    "Hui Lan",
-    "Scott E. Crawford",
-    "Zach Splain",
-    "Thomas Boyer",
-    "Paul Richard Ohodnicki",
-    "John P. Baltrus",
-    "Ran Zou",
-    "Mohan Wang",
-    "Kevin P. Chen"
+    "Jagannath Devkota",
+    "Tao Hong",
+    "Jeffrey T. Culp",
+    "Paul Richard Ohodnicki"
    ],
-   "venue": "Conference on Lasers and Electro-Optics",
+   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
    "year": 2019,
    "type": "conference-paper",
    "doi": "",
-   "url": "https://openalex.org/W2943838374",
-   "oa": false,
-   "oa_url": "",
+   "url": "https://www.osti.gov/biblio/1778642",
+   "oa": true,
+   "oa_url": "https://www.osti.gov/biblio/1778642",
    "cited_by": 0,
-   "topics": []
+   "topics": [
+    "infrastructure-monitoring",
+    "chemical-sensing",
+    "acoustic-sensing"
+   ]
   },
   {
    "id": "W4233566709",
@@ -6573,6 +6520,87 @@
    "topics": [
     "optical-thin-films",
     "chemical-sensing"
+   ]
+  },
+  {
+   "id": "W4288408953",
+   "title": "Temperature Effect on Electronic Structure of High-Temperature Sensing Materials",
+   "authors": [
+    "Yuning Wu",
+    "Jeffrey Wuenschell",
+    "Wissam Abdo Saidi",
+    "Paul Richard Ohodnicki",
+    "Benjamin T. Chorpening",
+    "Yuhua Duan"
+   ],
+   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+   "year": 2019,
+   "type": "conference-paper",
+   "doi": "",
+   "url": "https://www.osti.gov/biblio/1595611",
+   "oa": true,
+   "oa_url": "https://www.osti.gov/servlets/purl/1595611",
+   "cited_by": 0,
+   "topics": [
+    "temperature-sensing"
+   ]
+  },
+  {
+   "id": "W4288413434",
+   "title": "Probing the In Situ Electrochemical Reduction of Hierarchical Oxide-Derived Inverse Opals during the Conversion of CO2 into Fuels",
+   "authors": [
+    "Thuy‐Duong Nguyen‐Phan",
+    "Yunyun Zhou",
+    "Congjun Wang",
+    "Christopher Marin",
+    "Eli Stavitski",
+    "Eric J. Popczun",
+    "Yang Yu",
+    "Wenqian Xu",
+    "Bret H Howard",
+    "Mengling Y. Stuckman",
+    "Iradwikanari Waluyo",
+    "Paul Richard Ohodnicki",
+    "Douglas R. Kauffman"
+   ],
+   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+   "year": 2019,
+   "type": "conference-paper",
+   "doi": "",
+   "url": "https://www.osti.gov/biblio/1781286",
+   "oa": true,
+   "oa_url": "https://www.osti.gov/servlets/purl/1781286",
+   "cited_by": 0,
+   "topics": []
+  },
+  {
+   "id": "W4288420253",
+   "title": "Strain Annealed Metal Amorphous Nanocomposite Soft Magnetic materials: Manufacturing, Applications, Optimization, and Data Sheets",
+   "authors": [
+    "Seung‐Ryul Moon",
+    "Kevin Byerly",
+    "Paul Richard Ohodnicki",
+    "Michael McHenry",
+    "Satoru Simizu",
+    "Alex Leary",
+    "Vladamir Keylin",
+    "Ronald D. Noebe",
+    "Randy R. Bowman",
+    "Richard Byron Beddingfield",
+    "Subhashish Bhattacharya"
+   ],
+   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+   "year": 2019,
+   "type": "conference-paper",
+   "doi": "",
+   "url": "https://www.osti.gov/biblio/1781284",
+   "oa": true,
+   "oa_url": "https://www.osti.gov/biblio/1781284",
+   "cited_by": 0,
+   "topics": [
+    "ferrites-nanocomposites",
+    "amorphous-nanocrystalline",
+    "processing"
    ]
   },
   {
@@ -6644,7 +6672,7 @@
    "url": "https://doi.org/10.1021/acssensors.7b00808",
    "oa": true,
    "oa_url": "https://www.osti.gov/servlets/purl/1455424",
-   "cited_by": 223,
+   "cited_by": 231,
    "topics": [
     "optical-thin-films",
     "chemical-sensing"
@@ -6659,7 +6687,7 @@
     "Paul Richard Ohodnicki",
     "Jinichiro Nakano",
     "Bo Liu",
-    "Benjamin Chorpening"
+    "Benjamin T. Chorpening"
    ],
    "venue": "Applied Physics Reviews",
    "year": 2018,
@@ -6668,7 +6696,7 @@
    "url": "https://doi.org/10.1063/1.5010184",
    "oa": false,
    "oa_url": "",
-   "cited_by": 139,
+   "cited_by": 144,
    "topics": [
     "single-crystal-fibers",
     "chemical-sensing"
@@ -6692,7 +6720,7 @@
    "url": "https://doi.org/10.1039/c7nr09536h",
    "oa": true,
    "oa_url": "https://arxiv.org/pdf/1712.08468",
-   "cited_by": 132,
+   "cited_by": 136,
    "topics": [
     "chemical-sensing",
     "temperature-sensing",
@@ -6716,9 +6744,9 @@
    "type": "article",
    "doi": "https://doi.org/10.1021/acssensors.7b00891",
    "url": "https://doi.org/10.1021/acssensors.7b00891",
-   "oa": false,
-   "oa_url": "",
-   "cited_by": 80,
+   "oa": true,
+   "oa_url": "https://www.osti.gov/servlets/purl/1461083",
+   "cited_by": 81,
    "topics": [
     "chemical-sensing"
    ]
@@ -6772,7 +6800,7 @@
    "url": "https://doi.org/10.1016/j.jpowsour.2018.03.025",
    "oa": true,
    "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S0378775318302490",
-   "cited_by": 62,
+   "cited_by": 59,
    "topics": []
   },
   {
@@ -6790,7 +6818,7 @@
    "url": "https://doi.org/10.1109/tmag.2018.2794390",
    "oa": true,
    "oa_url": "https://www.osti.gov/servlets/purl/1435139",
-   "cited_by": 52,
+   "cited_by": 54,
    "topics": [
     "ferrites-nanocomposites",
     "amorphous-nanocrystalline"
@@ -6807,7 +6835,7 @@
     "Vladimir Keylin",
     "Michael Edward McHenry",
     "Satoru Simizu",
-    "Richard Beddingfield",
+    "Richard Byron Beddingfield",
     "Ying Yu",
     "G. Feichter",
     "R.D. Noebe",
@@ -6847,7 +6875,7 @@
    "url": "https://doi.org/10.1021/acsami.8b11956",
    "oa": true,
    "oa_url": "https://www.osti.gov/servlets/purl/1509701",
-   "cited_by": 36,
+   "cited_by": 37,
    "topics": [
     "optical-thin-films",
     "chemical-sensing",
@@ -6859,9 +6887,9 @@
    "title": "First-Principles Investigations of the Temperature Dependence of Electronic Structure and Optical Properties of Rutile TiO2",
    "authors": [
     "Yu‐Ning Wu",
-    "Wissam  Abdo Saidi",
+    "Wissam Abdo Saidi",
     "Paul Richard Ohodnicki",
-    "Benjamin Chorpening",
+    "Benjamin T. Chorpening",
     "Yuhua Duan"
    ],
    "venue": "The Journal of Physical Chemistry C",
@@ -6869,8 +6897,8 @@
    "type": "article",
    "doi": "https://doi.org/10.1021/acs.jpcc.8b06941",
    "url": "https://doi.org/10.1021/acs.jpcc.8b06941",
-   "oa": false,
-   "oa_url": "",
+   "oa": true,
+   "oa_url": "https://www.osti.gov/servlets/purl/1509732",
    "cited_by": 31,
    "topics": []
   },
@@ -6915,7 +6943,7 @@
    "url": "https://doi.org/10.1039/c8tc02513d",
    "oa": false,
    "oa_url": "",
-   "cited_by": 25,
+   "cited_by": 26,
    "topics": []
   },
   {
@@ -6929,7 +6957,7 @@
     "Kerstin Kleese van Dam",
     "Sayeef Salahuddin",
     "James Ang",
-    "Thomas Martin Conte",
+    "Thomas M. Conte",
     "Debdeep Jena",
     "Robert Kaplar",
     "Harry A. Atwater",
@@ -6941,26 +6969,26 @@
     "M. S. Witherell",
     "Khurram K. Afridi",
     "Simon S. Ang",
-    "Jonathan Bock",
+    "Jonathan Anton Bock",
     "Srabanti Chowdhury",
     "Suman Datta",
-    "K. R. Evans",
-    "Jack Flicker",
+    "Keith R. Evans",
+    "Jack David Flicker",
     "M.A. Hollis",
     "N. M. Johnson",
     "Ken Jones",
     "Peter Michael Kogge",
     "Sriram Krishnamoorthy",
     "Matthew J. Marinella",
-    "Todd Monson",
+    "Todd Charles Monson",
     "Sreekant V. J. Narumanchi",
     "Paul Richard Ohodnicki",
     "R. Ramesh",
     "Michael L. Schuette",
     "John M. Shalf",
     "Shadi Shahedipour‐Sandvik",
-    "Jerry A. Simmons",
-    "Valerie Taylor",
+    "Jerry Alvon Simmons",
+    "Valerie E. Taylor",
     "Tom Theis",
     "Eric Ralph Colby",
     "Robinson E. Pino",
@@ -6977,7 +7005,7 @@
    "url": "https://doi.org/10.2172/1616249",
    "oa": true,
    "oa_url": "https://www.osti.gov/servlets/purl/1616249",
-   "cited_by": 23,
+   "cited_by": 24,
    "topics": []
   },
   {
@@ -7001,7 +7029,7 @@
    "url": "https://doi.org/10.1002/adom.201700829",
    "oa": false,
    "oa_url": "",
-   "cited_by": 22,
+   "cited_by": 23,
    "topics": [
     "amorphous-nanocrystalline"
    ]
@@ -7026,7 +7054,7 @@
    "url": "https://doi.org/10.1109/acp.2018.8595809",
    "oa": false,
    "oa_url": "",
-   "cited_by": 19,
+   "cited_by": 20,
    "topics": [
     "infrastructure-monitoring",
     "chemical-sensing",
@@ -7058,13 +7086,36 @@
    ]
   },
   {
+   "id": "W2883156762",
+   "title": "Flexible nanograss with highest combination of transparency and haze for optoelectronic plastic substrates",
+   "authors": [
+    "Sajad Haghanifar",
+    "Rafael Rodríguez De Vecchis",
+    "Ki‐Joong Kim",
+    "Jeffrey Wuenschell",
+    "Sooraj Sharma",
+    "Ping Lu",
+    "Paul Richard Ohodnicki",
+    "Paul W. Leu"
+   ],
+   "venue": "Nanotechnology",
+   "year": 2018,
+   "type": "article",
+   "doi": "https://doi.org/10.1088/1361-6528/aad671",
+   "url": "https://doi.org/10.1088/1361-6528/aad671",
+   "oa": true,
+   "oa_url": "https://iopscience.iop.org/article/10.1088/1361-6528/aad671/pdf",
+   "cited_by": 16,
+   "topics": []
+  },
+  {
    "id": "W2905813769",
    "title": "Large Scale Grid Integration of Photovoltaic and Energy Storage Systems Using Triple Port Dual Active Bridge Converter Modules",
    "authors": [
     "Viju Nair R",
     "Srinivas Gulur",
     "Ritwik Chattopadhyay",
-    "Richard Beddingfield",
+    "Richard Byron Beddingfield",
     "Shashank Mathur",
     "Subhashish Bhattacharya",
     "Ghanshyamsinh Gohil",
@@ -7098,7 +7149,7 @@
     "Michael Buric",
     "Ming-Jun Li",
     "David M. Carpenter",
-    "Joshua Daw",
+    "Joshua Earl Daw",
     "Kevin P. Chen"
    ],
    "venue": "Conference on Lasers and Electro-Optics",
@@ -7112,33 +7163,10 @@
    "topics": []
   },
   {
-   "id": "W2883156762",
-   "title": "Flexible nanograss with highest combination of transparency and haze for optoelectronic plastic substrates",
-   "authors": [
-    "Sajad Haghanifar",
-    "Rafael Rodríguez De Vecchis",
-    "Ki‐Joong Kim",
-    "Jeffrey Wuenschell",
-    "Sooraj Sharma",
-    "Ping Lu",
-    "Paul Richard Ohodnicki",
-    "Paul W. Leu"
-   ],
-   "venue": "Nanotechnology",
-   "year": 2018,
-   "type": "article",
-   "doi": "https://doi.org/10.1088/1361-6528/aad671",
-   "url": "https://doi.org/10.1088/1361-6528/aad671",
-   "oa": true,
-   "oa_url": "https://iopscience.iop.org/article/10.1088/1361-6528/aad671/pdf",
-   "cited_by": 15,
-   "topics": []
-  },
-  {
    "id": "W2806366205",
    "title": "Thermal profile shaping and loss impacts of strain annealing on magnetic ribbon cores",
    "authors": [
-    "Richard Beddingfield",
+    "Richard Byron Beddingfield",
     "Subhashish Bhattacharya",
     "Kevin Byerly",
     "Satoru Simizu",
@@ -7258,6 +7286,26 @@
    ]
   },
   {
+   "id": "W2906990538",
+   "title": "Wireless CO2 SAW Sensors with a Nanoporous ZIF-8 Sensing Layer",
+   "authors": [
+    "David W. Greve",
+    "Jagannath Devkota",
+    "Paul Richard Ohodnicki"
+   ],
+   "venue": "IEEE International Ultrasonics Symposium",
+   "year": 2018,
+   "type": "conference-paper",
+   "doi": "https://doi.org/10.1109/ultsym.2018.8580119",
+   "url": "https://doi.org/10.1109/ultsym.2018.8580119",
+   "oa": false,
+   "oa_url": "",
+   "cited_by": 9,
+   "topics": [
+    "chemical-sensing"
+   ]
+  },
+  {
    "id": "W3154679792",
    "title": "Fe Thin Film Coated Optics for Monitoring Internal Corrosion in Natural Gas Pipelines",
    "authors": [
@@ -7276,26 +7324,6 @@
    "topics": [
     "optical-thin-films",
     "infrastructure-monitoring"
-   ]
-  },
-  {
-   "id": "W2906990538",
-   "title": "Wireless CO2 SAW Sensors with a Nanoporous ZIF-8 Sensing Layer",
-   "authors": [
-    "David W. Greve",
-    "Jagannath Devkota",
-    "Paul Richard Ohodnicki"
-   ],
-   "venue": "IEEE International Ultrasonics Symposium",
-   "year": 2018,
-   "type": "conference-paper",
-   "doi": "https://doi.org/10.1109/ultsym.2018.8580119",
-   "url": "https://doi.org/10.1109/ultsym.2018.8580119",
-   "oa": false,
-   "oa_url": "",
-   "cited_by": 8,
-   "topics": [
-    "chemical-sensing"
    ]
   },
   {
@@ -7352,7 +7380,7 @@
     "Aidong Yan",
     "Paul Richard Ohodnicki",
     "Albert C. To",
-    "Kevin Chen"
+    "Kevin P. Chen"
    ],
    "venue": "Conference on Lasers and Electro-Optics",
    "year": 2018,
@@ -7452,6 +7480,27 @@
    "topics": []
   },
   {
+   "id": "W4288363399",
+   "title": "Sensor devices comprising a metal-organic framework material and methods of making and using the same",
+   "authors": [
+    "Chih-Hung Chang",
+    "Ki‐Joong Kim",
+    "Alan X. Wang",
+    "Yujing Zhang",
+    "Xinyuan Chong",
+    "Paul Richard Ohodnicki"
+   ],
+   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+   "year": 2018,
+   "type": "other",
+   "doi": "",
+   "url": "https://www.osti.gov/servlets/purl/1453790",
+   "oa": true,
+   "oa_url": "https://www.osti.gov/biblio/1453790",
+   "cited_by": 1,
+   "topics": []
+  },
+  {
    "id": "W2803289343",
    "title": "Distributed Real-Time Temperature Rise Monitoring of Transformers (Conference Presentation)",
    "authors": [
@@ -7517,6 +7566,47 @@
    ]
   },
   {
+   "id": "W4289117719",
+   "title": "Distributed Fiber Optic pH Sensor for the Application in the Wellbores",
+   "authors": [
+    "Fei Lu",
+    "Ruishu Feng Wright",
+    "Ping Lu",
+    "Paul Richard Ohodnicki"
+   ],
+   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+   "year": 2018,
+   "type": "conference-paper",
+   "doi": "",
+   "url": "https://www.osti.gov/biblio/1595380",
+   "oa": true,
+   "oa_url": "https://www.osti.gov/servlets/purl/1595380",
+   "cited_by": 0,
+   "topics": [
+    "chemical-sensing"
+   ]
+  },
+  {
+   "id": "W4300722990",
+   "title": "Thermally emissive sensing materials for chemical spectroscopy analysis",
+   "authors": [
+    "Zsolt L. Poole",
+    "Paul Richard Ohodnicki"
+   ],
+   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+   "year": 2018,
+   "type": "other",
+   "doi": "",
+   "url": "https://www.osti.gov/servlets/purl/1440529",
+   "oa": true,
+   "oa_url": "https://www.osti.gov/biblio/1440529",
+   "cited_by": 0,
+   "topics": [
+    "chemical-sensing",
+    "temperature-sensing"
+   ]
+  },
+  {
    "id": "W2786941530",
    "title": "Acoustic Sensors Coated with a Metal-Organic Framework for Room Temperature Monitoring of Carbon Dioxide and Methane",
    "authors": [
@@ -7562,6 +7652,29 @@
    "cited_by": 0,
    "topics": [
     "chemical-sensing"
+   ]
+  },
+  {
+   "id": "W4214783785",
+   "title": "First-principles Study of the Temperature Dependence of Energy Gaps and Optical Properties in High-temperature Gas Sensor Materials",
+   "authors": [
+    "Yuning Wu",
+    "Paul Richard Ohodnicki",
+    "Benjamin T. Chorpening",
+    "Yuhua Duan",
+    "Wissam Abdo Saidi"
+   ],
+   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+   "year": 2018,
+   "type": "conference-paper",
+   "doi": "",
+   "url": "https://www.osti.gov/biblio/1530572",
+   "oa": true,
+   "oa_url": "https://www.osti.gov/servlets/purl/1530572",
+   "cited_by": 0,
+   "topics": [
+    "chemical-sensing",
+    "temperature-sensing"
    ]
   },
   {
@@ -7626,7 +7739,7 @@
    "url": "https://doi.org/10.3390/s17040801",
    "oa": true,
    "oa_url": "https://www.mdpi.com/1424-8220/17/4/801/pdf?version=1492760531",
-   "cited_by": 326,
+   "cited_by": 338,
    "topics": [
     "chemical-sensing"
    ]
@@ -7646,7 +7759,7 @@
    "url": "https://doi.org/10.1109/jsen.2017.2735193",
    "oa": true,
    "oa_url": "https://www.osti.gov/servlets/purl/1479646",
-   "cited_by": 171,
+   "cited_by": 174,
    "topics": [
     "power-components",
     "chemical-sensing"
@@ -7673,7 +7786,7 @@
    "url": "https://doi.org/10.1038/s41598-017-09934-3",
    "oa": true,
    "oa_url": "https://www.nature.com/articles/s41598-017-09934-3.pdf",
-   "cited_by": 131,
+   "cited_by": 133,
    "topics": []
   },
   {
@@ -7716,7 +7829,7 @@
    "url": "https://doi.org/10.1016/j.scriptamat.2017.08.043",
    "oa": true,
    "oa_url": "https://www.osti.gov/servlets/purl/1435136",
-   "cited_by": 48,
+   "cited_by": 49,
    "topics": [
     "ferrites-nanocomposites",
     "amorphous-nanocrystalline",
@@ -7733,14 +7846,14 @@
     "Grigorios Panagakos",
     "Paul Richard Ohodnicki"
    ],
-   "venue": "Sensors and Actuators B Chemical",
+   "venue": "Sensors and Actuators B: Chemical",
    "year": 2017,
    "type": "article",
    "doi": "https://doi.org/10.1016/j.snb.2017.08.026",
    "url": "https://doi.org/10.1016/j.snb.2017.08.026",
    "oa": true,
    "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S092540051731448X",
-   "cited_by": 47,
+   "cited_by": 49,
    "topics": [
     "chemical-sensing",
     "temperature-sensing"
@@ -7763,7 +7876,7 @@
    "url": "https://doi.org/10.1007/s11837-017-2480-x",
    "oa": true,
    "oa_url": "https://www.osti.gov/servlets/purl/1435137",
-   "cited_by": 45,
+   "cited_by": 46,
    "topics": [
     "ferrites-nanocomposites",
     "amorphous-nanocrystalline",
@@ -7777,7 +7890,7 @@
    "authors": [
     "Yuhua Duan",
     "Paul Richard Ohodnicki",
-    "Benjamin Chorpening",
+    "Benjamin T. Chorpening",
     "Gregory Hackett"
    ],
    "venue": "Journal of Solid State Chemistry",
@@ -7865,7 +7978,7 @@
    "id": "W2592250649",
    "title": "Portable Luminescence Based Fiber Optic Probe for REE Detection and Quantification",
    "authors": [
-    "John C. Ahern",
+    "John Cory Ahern",
     "Zsolt L. Poole",
     "John P. Baltrus",
     "Paul Richard Ohodnicki"
@@ -7877,7 +7990,7 @@
    "url": "https://doi.org/10.1109/jsen.2017.2676002",
    "oa": false,
    "oa_url": "",
-   "cited_by": 20,
+   "cited_by": 19,
    "topics": []
   },
   {
@@ -7934,7 +8047,7 @@
     "Paul H. Zandhuis",
     "Chenhu Sun",
     "Alex Leary",
-    "Richard Beddingfield",
+    "Richard Byron Beddingfield",
     "Michael Edward McHenry",
     "Paul Richard Ohodnicki"
    ],
@@ -7993,8 +8106,8 @@
    "type": "conference-paper",
    "doi": "https://doi.org/10.1149/07801.0689ecst",
    "url": "https://doi.org/10.1149/07801.0689ecst",
-   "oa": true,
-   "oa_url": "https://iopscience.iop.org/article/10.1149/07801.0689ecst/pdf",
+   "oa": false,
+   "oa_url": "",
    "cited_by": 9,
    "topics": [
     "amorphous-nanocrystalline"
@@ -8033,7 +8146,7 @@
    "doi": "https://doi.org/10.1149/2.1451704jes",
    "url": "https://doi.org/10.1149/2.1451704jes",
    "oa": true,
-   "oa_url": "https://iopscience.iop.org/article/10.1149/2.1451704jes/pdf",
+   "oa_url": "https://www.osti.gov/servlets/purl/1374181",
    "cited_by": 7,
    "topics": [
     "optical-thin-films",
@@ -8082,8 +8195,8 @@
    "type": "conference-paper",
    "doi": "https://doi.org/10.1149/07801.0701ecst",
    "url": "https://doi.org/10.1149/07801.0701ecst",
-   "oa": true,
-   "oa_url": "https://iopscience.iop.org/article/10.1149/07801.0701ecst/pdf",
+   "oa": false,
+   "oa_url": "",
    "cited_by": 4,
    "topics": [
     "optical-thin-films"
@@ -8095,7 +8208,7 @@
    "authors": [
     "Yuhua Duan",
     "Paul Richard Ohodnicki",
-    "Benjamin Chorpening",
+    "Benjamin T. Chorpening",
     "Harry Abernathy",
     "Gregory Hackett"
    ],
@@ -8122,7 +8235,7 @@
     "Albert C. To",
     "Paul Richard Ohodnicki",
     "Michael Buric",
-    "Kevin Chen"
+    "Kevin P. Chen"
    ],
    "venue": "Conference on Lasers and Electro-Optics",
    "year": 2017,
@@ -8134,6 +8247,27 @@
    "cited_by": 4,
    "topics": [
     "processing"
+   ]
+  },
+  {
+   "id": "W2809914197",
+   "title": "Fe Thin Film Coated Optics for Corrosion Monitoring",
+   "authors": [
+    "Ruishu Feng",
+    "Margaret E. Ziomek-Moroz",
+    "Paul Richard Ohodnicki"
+   ],
+   "venue": "Imaging and Applied Optics",
+   "year": 2017,
+   "type": "conference-paper",
+   "doi": "https://doi.org/10.1364/aio.2017.am4a.2",
+   "url": "https://doi.org/10.1364/aio.2017.am4a.2",
+   "oa": false,
+   "oa_url": "",
+   "cited_by": 4,
+   "topics": [
+    "optical-thin-films",
+    "infrastructure-monitoring"
    ]
   },
   {
@@ -8150,8 +8284,8 @@
    "type": "conference-paper",
    "doi": "https://doi.org/10.1149/07711.0809ecst",
    "url": "https://doi.org/10.1149/07711.0809ecst",
-   "oa": true,
-   "oa_url": "https://iopscience.iop.org/article/10.1149/07711.0809ecst/pdf",
+   "oa": false,
+   "oa_url": "",
    "cited_by": 3,
    "topics": [
     "infrastructure-monitoring"
@@ -8176,27 +8310,6 @@
    "cited_by": 3,
    "topics": [
     "single-crystal-fibers"
-   ]
-  },
-  {
-   "id": "W2809914197",
-   "title": "Fe Thin Film Coated Optics for Corrosion Monitoring",
-   "authors": [
-    "Ruishu Feng",
-    "Margaret E. Ziomek-Moroz",
-    "Paul Richard Ohodnicki"
-   ],
-   "venue": "Imaging and Applied Optics",
-   "year": 2017,
-   "type": "conference-paper",
-   "doi": "https://doi.org/10.1364/aio.2017.am4a.2",
-   "url": "https://doi.org/10.1364/aio.2017.am4a.2",
-   "oa": false,
-   "oa_url": "",
-   "cited_by": 3,
-   "topics": [
-    "optical-thin-films",
-    "infrastructure-monitoring"
    ]
   },
   {
@@ -8252,7 +8365,7 @@
    "authors": [
     "Yuhua Duan",
     "Paul Richard Ohodnicki",
-    "Benjamin Chorpening"
+    "Benjamin T. Chorpening"
    ],
    "venue": "APS March Meeting Abstracts",
    "year": 2017,
@@ -8273,7 +8386,7 @@
     "Michael Buric",
     "Shiwoo Lee",
     "Ming-Jun Li",
-    "Kevin Chen"
+    "Kevin P. Chen"
    ],
    "venue": "Conference on Lasers and Electro-Optics",
    "year": 2017,
@@ -8311,6 +8424,51 @@
    ]
   },
   {
+   "id": "W4297754203",
+   "title": "Theoretical Studies of Temperature Dependence of Energy Gaps in Gas Sensor Materials",
+   "authors": [
+    "Yuning Wu",
+    "Yuhua Duan",
+    "Paul Richard Ohodnicki",
+    "Benjamin T. Chorpening",
+    "Saidi A. Wissam"
+   ],
+   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+   "year": 2017,
+   "type": "conference-paper",
+   "doi": "",
+   "url": "https://www.osti.gov/biblio/1532351",
+   "oa": true,
+   "oa_url": "https://www.osti.gov/servlets/purl/1532351",
+   "cited_by": 0,
+   "topics": [
+    "chemical-sensing",
+    "temperature-sensing"
+   ]
+  },
+  {
+   "id": "W4293378143",
+   "title": "Classifying Heterogeneity in Porous, Composite Electrode Microstructures",
+   "authors": [
+    "Paul Richard Ohodnicki",
+    "Harry Abernathy",
+    "Gregory Hackett",
+    "Yu‐Ting Hsu",
+    "Paul A. Salvador",
+    "Rubayyat Mahbub",
+    "William K. Epting"
+   ],
+   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+   "year": 2017,
+   "type": "conference-paper",
+   "doi": "",
+   "url": "https://www.osti.gov/biblio/1562259",
+   "oa": true,
+   "oa_url": "https://www.osti.gov/servlets/purl/1562259",
+   "cited_by": 0,
+   "topics": []
+  },
+  {
    "id": "W2789133883",
    "title": "KimKi-JoongChemBioEnvEngPlasmonics-Enhanced.pdf",
    "authors": [
@@ -8341,7 +8499,7 @@
    "authors": [
     "Yuhua Duan",
     "Paul Richard Ohodnicki",
-    "Benjamin Chorpening",
+    "Benjamin T. Chorpening",
     "Harry Abernathy",
     "Gregory Hackett"
    ],
@@ -8406,6 +8564,27 @@
    "topics": [
     "amorphous-nanocrystalline"
    ]
+  },
+  {
+   "id": "W4297687257",
+   "title": "Classifying Sources of Heterogeneity in Porous, Composite Solid Oxide Fuel Cell Electrodes",
+   "authors": [
+    "Harry Abernathy",
+    "Gregory Hackett",
+    "Yu‐Ting Hsu",
+    "Paul A. Salvador",
+    "Rubayyat Mahbub",
+    "Paul Richard Ohodnicki"
+   ],
+   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+   "year": 2017,
+   "type": "conference-paper",
+   "doi": "",
+   "url": "https://www.osti.gov/biblio/1562257",
+   "oa": true,
+   "oa_url": "https://www.osti.gov/servlets/purl/1562257",
+   "cited_by": 0,
+   "topics": []
   },
   {
    "id": "W2610435713",
@@ -8482,7 +8661,7 @@
    "authors": [
     "Yuhua Duan",
     "Paul Richard Ohodnicki",
-    "Benjamin Chorpening"
+    "Benjamin T. Chorpening"
    ],
    "venue": "Bulletin of the American Physical Society",
    "year": 2017,
@@ -8513,7 +8692,7 @@
    "url": "https://doi.org/10.1021/acsami.6b01709",
    "oa": true,
    "oa_url": "https://www.osti.gov/servlets/purl/1328390",
-   "cited_by": 93,
+   "cited_by": 94,
    "topics": [
     "optical-thin-films",
     "temperature-sensing"
@@ -8531,7 +8710,7 @@
     "Chih‐Hung Chang",
     "Alan X. Wang"
    ],
-   "venue": "Sensors and Actuators B Chemical",
+   "venue": "Sensors and Actuators B: Chemical",
    "year": 2016,
    "type": "article",
    "doi": "https://doi.org/10.1016/j.snb.2016.03.135",
@@ -8561,7 +8740,7 @@
    "url": "https://doi.org/10.1557/jmr.2016.324",
    "oa": false,
    "oa_url": "",
-   "cited_by": 55,
+   "cited_by": 56,
    "topics": [
     "ferrites-nanocomposites",
     "amorphous-nanocrystalline",
@@ -8595,12 +8774,12 @@
    "authors": [
     "Li Yu",
     "Elizabeth Bonnell",
-    "Daniel Homa",
+    "Daniel S. Homa",
     "Gary Pickrell",
     "Anbo Wang",
     "Paul Richard Ohodnicki",
     "Steven D. Woodruff",
-    "Benjamin Chorpening",
+    "Benjamin T. Chorpening",
     "Michael Buric"
    ],
    "venue": "Optical Fiber Technology",
@@ -8696,7 +8875,7 @@
    "url": "https://doi.org/10.1039/c6ra17725e",
    "oa": false,
    "oa_url": "",
-   "cited_by": 16,
+   "cited_by": 17,
    "topics": [
     "optical-thin-films"
    ]
@@ -8793,7 +8972,7 @@
     "Shuo Li",
     "Rongzhang Chen",
     "Paul Richard Ohodnicki",
-    "Kevin Chen"
+    "Kevin P. Chen"
    ],
    "venue": "Third Asia Pacific Optical Sensors Conference",
    "year": 2016,
@@ -8845,7 +9024,7 @@
     "Dustin M. Crandall",
     "Xuan Ye Liang",
     "Albert C. To",
-    "Kevin Chen"
+    "Kevin P. Chen"
    ],
    "venue": "Third Asia Pacific Optical Sensors Conference",
    "year": 2016,
@@ -8863,7 +9042,7 @@
    "id": "W2808288781",
    "title": "Near-Field Thermal Energy Conversion by Tunneling to a Waveguide",
    "authors": [
-    "Poole, Jacob L.",
+    "Jacob L. Poole",
     "Paul Richard Ohodnicki"
    ],
    "venue": "arXiv",
@@ -8922,6 +9101,24 @@
    ]
   },
   {
+   "id": "W4297945725",
+   "title": "Representative Volumes in Highly Heterogeneous Fuel Cell Materials",
+   "authors": [
+    "William K. Epting",
+    "Paul Richard Ohodnicki",
+    "Harry Abernathy"
+   ],
+   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+   "year": 2016,
+   "type": "conference-paper",
+   "doi": "",
+   "url": "https://www.osti.gov/biblio/1400383",
+   "oa": true,
+   "oa_url": "https://www.osti.gov/servlets/purl/1400383",
+   "cited_by": 0,
+   "topics": []
+  },
+  {
    "id": "W2953798843",
    "title": "High-Temperature First-Order-Reversal-Curve (FORC) Study of Magnetic Nanoparticle Materials",
    "authors": [
@@ -8956,6 +9153,52 @@
    "oa_url": "",
    "cited_by": 0,
    "topics": []
+  },
+  {
+   "id": "W4300261370",
+   "title": "Laser heated pedestal growth system commissioning and fiber processing",
+   "authors": [
+    "Michael Buric",
+    "M. Joseph Yip",
+    "Benjamin T. Chorpening",
+    "Paul Richard Ohodnicki",
+    "Ronald W. Breault",
+    "Randall S. Gemmen",
+    "Kurt S. Rothenberger"
+   ],
+   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+   "year": 2016,
+   "type": "conference-paper",
+   "doi": "",
+   "url": "https://www.osti.gov/biblio/1246947",
+   "oa": true,
+   "oa_url": "https://www.osti.gov/biblio/1246947",
+   "cited_by": 0,
+   "topics": [
+    "single-crystal-fibers"
+   ]
+  },
+  {
+   "id": "W4301521088",
+   "title": "XPS Study of the Stability of Au-Nanoparticle Incorporated Oxides for Optical Sensing of H2 at High Temperatures",
+   "authors": [
+    "John P. Baltrus",
+    "Paul Richard Ohodnicki",
+    "Gordon R. Holcomb",
+    "Joseph H. Tylczak"
+   ],
+   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+   "year": 2016,
+   "type": "conference-paper",
+   "doi": "",
+   "url": "https://www.osti.gov/biblio/1546954",
+   "oa": true,
+   "oa_url": "https://www.osti.gov/servlets/purl/1546954",
+   "cited_by": 0,
+   "topics": [
+    "optical-thin-films",
+    "temperature-sensing"
+   ]
   },
   {
    "id": "W2273811473",
@@ -9010,8 +9253,8 @@
    "authors": [
     "Douglas R. Kauffman",
     "Jay Thakkar",
-    "Rajan Siva",
-    "Christopher Matranga",
+    "Rajan C. Siva",
+    "Christopher S. Matranga",
     "Paul Richard Ohodnicki",
     "Chenjie Zeng",
     "Rongchao M. Jin"
@@ -9023,7 +9266,7 @@
    "url": "https://doi.org/10.1021/acsami.5b04393",
    "oa": true,
    "oa_url": "https://www.osti.gov/servlets/purl/1240139",
-   "cited_by": 260,
+   "cited_by": 267,
    "topics": []
   },
   {
@@ -9057,13 +9300,13 @@
     "John P. Baltrus",
     "T.D. Brown"
    ],
-   "venue": "Sensors and Actuators B Chemical",
+   "venue": "Sensors and Actuators B: Chemical",
    "year": 2015,
    "type": "article",
    "doi": "https://doi.org/10.1016/j.snb.2015.02.076",
    "url": "https://doi.org/10.1016/j.snb.2015.02.076",
-   "oa": false,
-   "oa_url": "",
+   "oa": true,
+   "oa_url": "https://www.osti.gov/servlets/purl/1221798",
    "cited_by": 66,
    "topics": [
     "ferrites-nanocomposites"
@@ -9080,7 +9323,7 @@
     "Kirk R. Gerdes",
     "Paul Richard Ohodnicki"
    ],
-   "venue": "Sensors and Actuators B Chemical",
+   "venue": "Sensors and Actuators B: Chemical",
    "year": 2015,
    "type": "article",
    "doi": "https://doi.org/10.1016/j.snb.2015.07.046",
@@ -9127,7 +9370,7 @@
     "Paul Richard Ohodnicki",
     "Jonathan W. Lekse",
     "James P. Lewis",
-    "Christopher Matranga"
+    "Christopher S. Matranga"
    ],
    "venue": "Journal of Materials Chemistry A",
    "year": 2015,
@@ -9225,7 +9468,7 @@
    "url": "https://doi.org/10.1063/1.4919230",
    "oa": true,
    "oa_url": "https://www.osti.gov/servlets/purl/1179491",
-   "cited_by": 25,
+   "cited_by": 26,
    "topics": [
     "ferrites-nanocomposites",
     "magnetic-characterization"
@@ -9275,6 +9518,28 @@
    ]
   },
   {
+   "id": "W2217818785",
+   "title": "Sub-cm Resolution Distributed Fiber Optic Hydrogen Sensing with Nano-Engineered TiO2",
+   "authors": [
+    "Zsolt L. Poole",
+    "Paul Richard Ohodnicki",
+    "Aidong Yan",
+    "Yuankun Lin",
+    "Kevin P. Chen"
+   ],
+   "venue": "arXiv",
+   "year": 2015,
+   "type": "preprint",
+   "doi": "https://doi.org/10.48550/arxiv.1508.00854",
+   "url": "https://doi.org/10.48550/arxiv.1508.00854",
+   "oa": true,
+   "oa_url": "https://arxiv.org/pdf/1508.00854",
+   "cited_by": 4,
+   "topics": [
+    "chemical-sensing"
+   ]
+  },
+  {
    "id": "W2195478516",
    "title": "Correlated electron perovskite films for optical sensing applications",
    "authors": [
@@ -9293,35 +9558,13 @@
    "topics": []
   },
   {
-   "id": "W2217818785",
-   "title": "Sub-cm Resolution Distributed Fiber Optic Hydrogen Sensing with Nano-Engineered TiO2",
-   "authors": [
-    "Zsolt L. Poole",
-    "Paul Richard Ohodnicki",
-    "Aidong Yan",
-    "Yuankun Lin",
-    "Kevin Chen"
-   ],
-   "venue": "arXiv",
-   "year": 2015,
-   "type": "preprint",
-   "doi": "https://doi.org/10.48550/arxiv.1508.00854",
-   "url": "https://doi.org/10.48550/arxiv.1508.00854",
-   "oa": true,
-   "oa_url": "https://arxiv.org/pdf/1508.00854",
-   "cited_by": 3,
-   "topics": [
-    "chemical-sensing"
-   ]
-  },
-  {
    "id": "W1878893976",
    "title": "The optical applications of 3D sub-wavelength block-copolymer nanostructured functional materials",
    "authors": [
     "Zsolt L. Poole",
     "Aidong Yan",
     "Paul Richard Ohodnicki",
-    "Kevin Chen"
+    "Kevin P. Chen"
    ],
    "venue": "arXiv",
    "year": 2015,
@@ -9453,6 +9696,29 @@
    ]
   },
   {
+   "id": "W4297577420",
+   "title": "Angular interrogation of evanescent wave adsorption spectroscopy based sensors for harsh environment sensing applications",
+   "authors": [
+    "Michael Buric",
+    "Paul Richard Ohodnicki",
+    "Zsolt L. Poole",
+    "Wood, Congjun",
+    "Elwood, J."
+   ],
+   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+   "year": 2015,
+   "type": "conference-paper",
+   "doi": "",
+   "url": "https://www.osti.gov/biblio/1239666",
+   "oa": true,
+   "oa_url": "https://www.osti.gov/biblio/1239666",
+   "cited_by": 0,
+   "topics": [
+    "interrogators",
+    "chemical-sensing"
+   ]
+  },
+  {
    "id": "W1598579326",
    "title": "Stucture & property evolution of thin film soft magnetic nanocomposites in the CoFe(B)-SiOx system",
    "authors": [
@@ -9505,10 +9771,10 @@
    "authors": [
     "Douglas R. Kauffman",
     "Dominic R. Alfonso",
-    "Christopher Matranga",
+    "Christopher S. Matranga",
     "Paul Richard Ohodnicki",
     "Xingyi Deng",
-    "Rajan Siva",
+    "Rajan C. Siva",
     "Chenjie Zeng",
     "Rongchao M. Jin"
    ],
@@ -9533,7 +9799,7 @@
     "Andrew M. Schultz",
     "John P. Baltrus"
    ],
-   "venue": "Sensors and Actuators B Chemical",
+   "venue": "Sensors and Actuators B: Chemical",
    "year": 2014,
    "type": "article",
    "doi": "https://doi.org/10.1016/j.snb.2014.04.106",
@@ -9564,7 +9830,7 @@
    "url": "https://doi.org/10.1364/oe.22.002665",
    "oa": true,
    "oa_url": "https://doi.org/10.1364/oe.22.002665",
-   "cited_by": 49,
+   "cited_by": 50,
    "topics": []
   },
   {
@@ -9605,7 +9871,7 @@
    "url": "https://doi.org/10.1007/s11664-014-3469-7",
    "oa": false,
    "oa_url": "",
-   "cited_by": 21,
+   "cited_by": 22,
    "topics": [
     "amorphous-nanocrystalline"
    ]
@@ -9754,7 +10020,7 @@
    "authors": [
     "Michael Buric",
     "Paul Richard Ohodnicki",
-    "Benjamin Chorpening"
+    "Benjamin T. Chorpening"
    ],
    "venue": "Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE",
    "year": 2014,
@@ -9808,15 +10074,36 @@
    "topics": []
   },
   {
+   "id": "W4307610500",
+   "title": "Nanocomposite thin films for optical gas sensing",
+   "authors": [
+    "Paul Richard Ohodnicki",
+    "Thomas D. Brown"
+   ],
+   "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+   "year": 2014,
+   "type": "other",
+   "doi": "",
+   "url": "https://www.osti.gov/biblio/1134060",
+   "oa": true,
+   "oa_url": "https://www.osti.gov/servlets/purl/1134060",
+   "cited_by": 0,
+   "topics": [
+    "ferrites-nanocomposites",
+    "optical-thin-films",
+    "chemical-sensing"
+   ]
+  },
+  {
    "id": "W2266165497",
    "title": "Probing the Active Site Chemistry of Supported Gold Catalysts with Charged Au25 q Nanoclusters (q = -1, 0, +1)",
    "authors": [
     "Douglas R. Kauffman",
     "Dominic R. Alfonso",
-    "Christopher Matranga",
+    "Christopher S. Matranga",
     "Xingyi Deng",
     "Paul Richard Ohodnicki",
-    "Rajan Siva",
+    "Rajan C. Siva",
     "Rongchao M. Jin"
    ],
    "venue": "ECS Meeting Abstracts",
@@ -9839,7 +10126,7 @@
     "Paul Richard Ohodnicki",
     "Mark A. Andio",
     "James P. Lewis",
-    "Christopher Matranga"
+    "Christopher S. Matranga"
    ],
    "venue": "Nanoscale",
    "year": 2013,
@@ -9848,7 +10135,7 @@
    "url": "https://doi.org/10.1039/c3nr02001k",
    "oa": true,
    "oa_url": "https://www.osti.gov/servlets/purl/1129493",
-   "cited_by": 178,
+   "cited_by": 180,
    "topics": [
     "optical-thin-films"
    ]
@@ -9860,7 +10147,7 @@
     "Paul Richard Ohodnicki",
     "Michael Buric",
     "Thomas D. Brown",
-    "Christopher Matranga",
+    "Christopher S. Matranga",
     "Congjun Wang",
     "John P. Baltrus",
     "Mark A. Andio"
@@ -9889,7 +10176,7 @@
     "Bret H Howard",
     "Jonathan W. Lekse",
     "John P. Baltrus",
-    "Christopher Matranga"
+    "Christopher S. Matranga"
    ],
    "venue": "Topics in Catalysis",
    "year": 2013,
@@ -9898,7 +10185,7 @@
    "url": "https://doi.org/10.1007/s11244-013-0111-5",
    "oa": true,
    "oa_url": "https://www.osti.gov/servlets/purl/1127211",
-   "cited_by": 96,
+   "cited_by": 98,
    "topics": []
   },
   {
@@ -9919,7 +10206,7 @@
    "url": "https://doi.org/10.3390/s130606910",
    "oa": true,
    "oa_url": "https://www.mdpi.com/1424-8220/13/6/6910/pdf?version=1403327835",
-   "cited_by": 88,
+   "cited_by": 89,
    "topics": [
     "acoustic-sensing"
    ]
@@ -9961,7 +10248,7 @@
    "url": "https://doi.org/10.1007/s11664-013-2835-1",
    "oa": false,
    "oa_url": "",
-   "cited_by": 22,
+   "cited_by": 23,
    "topics": [
     "ferrites-nanocomposites"
    ]
@@ -9972,7 +10259,7 @@
    "authors": [
     "Michael Buric",
     "Paul Richard Ohodnicki",
-    "Benjamin Chorpening"
+    "Benjamin T. Chorpening"
    ],
    "venue": "Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE",
    "year": 2013,
@@ -10046,7 +10333,7 @@
     "Paul Richard Ohodnicki",
     "Bret H Howard",
     "Xingyi Deng",
-    "Christopher Matranga"
+    "Christopher S. Matranga"
    ],
    "venue": "ACS Catalysis",
    "year": 2012,
@@ -10055,7 +10342,7 @@
    "url": "https://doi.org/10.1021/cs300008g",
    "oa": true,
    "oa_url": "https://www.osti.gov/servlets/purl/1140006",
-   "cited_by": 463,
+   "cited_by": 468,
    "topics": []
   },
   {
@@ -10073,7 +10360,7 @@
    "url": "https://doi.org/10.1007/s11837-012-0350-0",
    "oa": false,
    "oa_url": "",
-   "cited_by": 219,
+   "cited_by": 223,
    "topics": [
     "power-components"
    ]
@@ -10095,7 +10382,7 @@
    "url": "https://doi.org/10.1063/1.3695380",
    "oa": true,
    "oa_url": "https://www.osti.gov/servlets/purl/1144982",
-   "cited_by": 73,
+   "cited_by": 74,
    "topics": [
     "optical-thin-films",
     "chemical-sensing",
@@ -10124,7 +10411,7 @@
    "url": "https://doi.org/10.1063/1.4751253",
    "oa": true,
    "oa_url": "https://figshare.com/articles/Giant_induced_magnetic_anisotropy_In_strain_annealed_Co-based_nanocomposite_alloys/6490499",
-   "cited_by": 56,
+   "cited_by": 58,
    "topics": [
     "ferrites-nanocomposites",
     "processing",
@@ -10184,7 +10471,7 @@
     "Thomas D. Brown",
     "Michael Buric",
     "John P. Baltrus",
-    "Benjamin Chorpening"
+    "Benjamin T. Chorpening"
    ],
    "venue": "Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE",
    "year": 2012,
@@ -10214,7 +10501,7 @@
    "url": "https://doi.org/10.1063/1.3675990",
    "oa": true,
    "oa_url": "https://aip.scitation.org/doi/pdf/10.1063/1.3675990",
-   "cited_by": 15,
+   "cited_by": 16,
    "topics": [
     "ferrites-nanocomposites"
    ]
@@ -10352,11 +10639,11 @@
     "Paul Richard Ohodnicki",
     "Thomas D. Brown",
     "Baltrus John",
-    "Benjamin Chorpening"
+    "Benjamin T. Chorpening"
    ],
    "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
    "year": 2012,
-   "type": "article",
+   "type": "conference-paper",
    "doi": "",
    "url": "https://www.osti.gov/servlets/purl/1061489",
    "oa": true,
@@ -10395,16 +10682,16 @@
     "Robert L. Thompson",
     "Paul Richard Ohodnicki",
     "John P. Baltrus",
-    "Christopher Matranga"
+    "Christopher S. Matranga"
    ],
    "venue": "Journal of Materials Chemistry",
    "year": 2011,
    "type": "article",
    "doi": "https://doi.org/10.1039/c1jm12367j",
    "url": "https://doi.org/10.1039/c1jm12367j",
-   "oa": false,
-   "oa_url": "",
-   "cited_by": 228,
+   "oa": true,
+   "oa_url": "https://www.osti.gov/servlets/purl/1136969",
+   "cited_by": 230,
    "topics": [
     "chemical-sensing"
    ]
@@ -10416,15 +10703,15 @@
     "Douglas R. Kauffman",
     "Paul Richard Ohodnicki",
     "Brian W. Kail",
-    "Christopher Matranga"
+    "Christopher S. Matranga"
    ],
    "venue": "The Journal of Physical Chemistry Letters",
    "year": 2011,
    "type": "article",
    "doi": "https://doi.org/10.1021/jz200850y",
    "url": "https://doi.org/10.1021/jz200850y",
-   "oa": false,
-   "oa_url": "",
+   "oa": true,
+   "oa_url": "https://digital.library.unt.edu/ark:/67531/metadc836954/m2/1/high_res_d/1036455.pdf",
    "cited_by": 46,
    "topics": [
     "optical-thin-films"
@@ -10468,7 +10755,7 @@
    "url": "https://doi.org/10.1080/14786430903405512",
    "oa": false,
    "oa_url": "",
-   "cited_by": 33,
+   "cited_by": 34,
    "topics": [
     "amorphous-nanocrystalline"
    ]
@@ -10513,7 +10800,7 @@
    "url": "https://doi.org/10.1063/1.3076043",
    "oa": false,
    "oa_url": "",
-   "cited_by": 84,
+   "cited_by": 87,
    "topics": []
   },
   {
@@ -10599,7 +10886,7 @@
    "url": "https://doi.org/10.1103/physrevb.78.144414",
    "oa": false,
    "oa_url": "",
-   "cited_by": 82,
+   "cited_by": 84,
    "topics": []
   },
   {
@@ -10634,9 +10921,9 @@
     "Yongliang Qin",
     "David E. Laughlin",
     "Michael Edward McHenry",
-    "M. Kodzuka",
+    "Masaya Kodzuka",
     "Tadakatsu Ohkubo",
-    "K. Hono",
+    "Kazuhiro Hono",
     "Matthew A. Willard"
    ],
    "venue": "Acta Materialia",
@@ -10709,7 +10996,7 @@
     "Michael Edward McHenry",
     "Katherine S. Ziemer",
     "Z. Chen",
-    "C. Vittoria",
+    "Carmine Vittoria",
     "Vincent G. Harris"
    ],
    "venue": "Journal of Applied Physics",
@@ -10751,8 +11038,8 @@
     "Zhaohui Chen",
     "Aria Yang",
     "Anton Gieler",
-    "Vince G. Harris",
-    "C. Vittoria",
+    "Vincent G. Harris",
+    "Carmine Vittoria",
     "Paul Richard Ohodnicki",
     "K. Y. Goh",
     "Michael Edward McHenry",
@@ -10782,7 +11069,7 @@
     "David E. Laughlin",
     "Michael Edward McHenry",
     "Tadakatsu Ohkubo",
-    "K. Hono"
+    "Kazuhiro Hono"
    ],
    "venue": "Journal of Applied Physics",
    "year": 2007,
@@ -10791,7 +11078,7 @@
    "url": "https://doi.org/10.1063/1.2714250",
    "oa": false,
    "oa_url": "",
-   "cited_by": 36,
+   "cited_by": 37,
    "topics": [
     "amorphous-nanocrystalline"
    ]
@@ -10814,7 +11101,7 @@
    "url": "https://doi.org/10.1063/1.2711283",
    "oa": false,
    "oa_url": "",
-   "cited_by": 24,
+   "cited_by": 25,
    "topics": [
     "ferrites-nanocomposites"
    ]
@@ -10826,14 +11113,14 @@
     "Paul Richard Ohodnicki",
     "K. Y. Goh",
     "Yuranan Hanlumyuang",
-    "Kyle J. Ramos",
+    "Kyle James Ramos",
     "Michael Edward McHenry",
     "Zhuhua Cai",
     "Katherine S. Ziemer",
     "Hadis Morkoç",
     "Necmi Bıyıklı",
     "Z. Chen",
-    "C. Vittoria",
+    "Carmine Vittoria",
     "Vincent G. Harris"
    ],
    "venue": "Journal of Applied Physics",
@@ -10921,7 +11208,7 @@
    "url": "https://doi.org/10.1063/1.2151821",
    "oa": false,
    "oa_url": "",
-   "cited_by": 12,
+   "cited_by": 11,
    "topics": []
   },
   {
@@ -10940,6 +11227,32 @@
    "oa": false,
    "oa_url": "",
    "cited_by": 1,
+   "topics": []
+  },
+  {
+   "id": "W7249678017",
+   "title": "Magnetic Core and Component Testing Automation for Industrial Benchmarking, Database Development, and Design Tools",
+   "authors": [
+    "Christopher Bracken",
+    "Souvik Das",
+    "Mark Juds",
+    "Joaquin Tristan",
+    "Jacob Ferrer",
+    "Paul Richard Ohodnicki",
+    "Brandon Grainger",
+    "Bharadwaj Reddy Andapally",
+    "Andre Oliviera",
+    "Johannes Beichler",
+    "Jake Perez"
+   ],
+   "venue": "",
+   "year": null,
+   "type": "conference-paper",
+   "doi": "https://doi.org/10.30420/566716355",
+   "url": "https://doi.org/10.30420/566716355",
+   "oa": false,
+   "oa_url": "",
+   "cited_by": 0,
    "topics": []
   }
  ]
